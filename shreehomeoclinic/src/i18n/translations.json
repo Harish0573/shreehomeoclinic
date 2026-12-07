@@ -1,0 +1,1738 @@
+{
+  "Home": {
+    "hi": "होम",
+    "mr": "मुख्यपृष्ठ"
+  },
+  "About": {
+    "hi": "परिचय",
+    "mr": "परिचय"
+  },
+  "About us": {
+    "hi": "हमारे बारे में",
+    "mr": "आमच्याबद्दल"
+  },
+  "About Us": {
+    "hi": "हमारे बारे में",
+    "mr": "आमच्याबद्दल"
+  },
+  "Services": {
+    "hi": "सेवाएँ",
+    "mr": "सेवा"
+  },
+  "Our Consultant": {
+    "hi": "हमारी परामर्शदाता",
+    "mr": "आमच्या सल्लागार"
+  },
+  "Our consultant": {
+    "hi": "हमारी परामर्शदाता",
+    "mr": "आमच्या सल्लागार"
+  },
+  "Consultant": {
+    "hi": "परामर्शदाता",
+    "mr": "सल्लागार"
+  },
+  "Contact": {
+    "hi": "संपर्क",
+    "mr": "संपर्क"
+  },
+  "Contact us": {
+    "hi": "संपर्क करें",
+    "mr": "संपर्क साधा"
+  },
+  "Contact Us": {
+    "hi": "संपर्क करें",
+    "mr": "संपर्क साधा"
+  },
+  "Book a consultation": {
+    "hi": "परामर्श बुक करें",
+    "mr": "सल्लामसलत बुक करा"
+  },
+  "Book an appointment": {
+    "hi": "अपॉइंटमेंट बुक करें",
+    "mr": "भेटीची वेळ ठरवा"
+  },
+  "Book appointment": {
+    "hi": "अपॉइंटमेंट लें",
+    "mr": "भेट ठरवा"
+  },
+  "Book Appointment": {
+    "hi": "अपॉइंटमेंट बुक करें",
+    "mr": "भेटीची वेळ ठरवा"
+  },
+  "Book consultation": {
+    "hi": "परामर्श बुक करें",
+    "mr": "सल्लामसलत बुक करा"
+  },
+  "Book your consultation": {
+    "hi": "अपना परामर्श बुक करें",
+    "mr": "आपली सल्लामसलत बुक करा"
+  },
+  "Book your appointment": {
+    "hi": "अपनी अपॉइंटमेंट बुक करें",
+    "mr": "आपली भेट ठरवा"
+  },
+  "CARE AREAS": {
+    "hi": "परामर्श के क्षेत्र",
+    "mr": "सल्लामसलतीचे क्षेत्र"
+  },
+  "Find the right starting point.": {
+    "hi": "सही शुरुआत चुनें।",
+    "mr": "योग्य सुरुवात निवडा."
+  },
+  "Explore all services": {
+    "hi": "सभी सेवाएँ देखें",
+    "mr": "सर्व सेवा पहा"
+  },
+  "Your health.": {
+    "hi": "आपका स्वास्थ्य।",
+    "mr": "आपले आरोग्य."
+  },
+  "Your mind.": {
+    "hi": "आपका मन।",
+    "mr": "आपले मन."
+  },
+  "Your well-being.": {
+    "hi": "आपकी खुशहाली।",
+    "mr": "आपले कल्याण."
+  },
+  "Care that listens. Guidance that matters.": {
+    "hi": "आपकी बात सुनने वाली देखभाल। सार्थक मार्गदर्शन।",
+    "mr": "आपले ऐकून घेणारी काळजी. महत्त्वाचे मार्गदर्शन."
+  },
+  "Personalized homeopathic consultation & compassionate counselling for a better approach to well-being.": {
+    "hi": "स्वास्थ्य और खुशहाली के लिए व्यक्तिगत होम्योपैथिक परामर्श एवं संवेदनशील काउंसलिंग।",
+    "mr": "उत्तम आरोग्यासाठी वैयक्तिक होमिओपॅथिक सल्लामसलत आणि संवेदनशील समुपदेशन."
+  },
+  "18+ years": {
+    "hi": "18+ वर्ष",
+    "mr": "१८+ वर्षे"
+  },
+  "Practising since 2007": {
+    "hi": "2007 से कार्यरत",
+    "mr": "२००७ पासून कार्यरत"
+  },
+  "BHMS consultant": {
+    "hi": "BHMS परामर्शदाता",
+    "mr": "BHMS सल्लागार"
+  },
+  "Homeopath & counsellor": {
+    "hi": "होम्योपैथ एवं काउंसलर",
+    "mr": "होमिओपॅथ व समुपदेशक"
+  },
+  "BHMS · Homeopath & Counsellor": {
+    "hi": "BHMS · होम्योपैथ एवं काउंसलर",
+    "mr": "BHMS · होमिओपॅथ व समुपदेशक"
+  },
+  "· Homeopath & Counsellor": {
+    "hi": "· होम्योपैथ एवं काउंसलर",
+    "mr": "· होमिओपॅथ व समुपदेशक"
+  },
+  "Personal attention": {
+    "hi": "व्यक्तिगत ध्यान",
+    "mr": "वैयक्तिक लक्ष"
+  },
+  "Individual consultations": {
+    "hi": "व्यक्तिगत परामर्श",
+    "mr": "वैयक्तिक सल्लामसलत"
+  },
+  "Request a convenient time": {
+    "hi": "सुविधाजनक समय का अनुरोध करें",
+    "mr": "सोयीच्या वेळेची विनंती करा"
+  },
+  "Meet Dr. Rani Chaudhary": {
+    "hi": "डॉ. रानी चौधरी से मिलें",
+    "mr": "डॉ. राणी चौधरी यांना भेटा"
+  },
+  "Find our clinic": {
+    "hi": "हमारा क्लिनिक खोजें",
+    "mr": "आमचे क्लिनिक शोधा"
+  },
+  "Opening hours and directions": {
+    "hi": "समय और रास्ता",
+    "mr": "वेळा आणि मार्ग"
+  },
+  "OUR CARE AREAS": {
+    "hi": "हमारे परामर्श क्षेत्र",
+    "mr": "आमची सल्लामसलत क्षेत्रे"
+  },
+  "Care for every stage of your life.": {
+    "hi": "जीवन के हर चरण में देखभाल।",
+    "mr": "जीवनाच्या प्रत्येक टप्प्यावर काळजी."
+  },
+  "View all consultation areas": {
+    "hi": "सभी परामर्श क्षेत्र देखें",
+    "mr": "सर्व सल्लामसलत क्षेत्रे पहा"
+  },
+  "WHY CHOOSE US": {
+    "hi": "हमें क्यों चुनें",
+    "mr": "आमची निवड का करावी"
+  },
+  "Care that puts you first.": {
+    "hi": "आपको प्राथमिकता देने वाली देखभाल।",
+    "mr": "आपल्याला प्राधान्य देणारी काळजी."
+  },
+  "A welcoming environment where your health, comfort and individual needs matter.": {
+    "hi": "एक स्वागतपूर्ण वातावरण जहाँ आपके स्वास्थ्य, आराम और व्यक्तिगत आवश्यकताओं का महत्व है।",
+    "mr": "आपले आरोग्य, आराम आणि वैयक्तिक गरजांना महत्त्व देणारे स्वागतशील वातावरण."
+  },
+  "Compassionate Care": {
+    "hi": "संवेदनशील देखभाल",
+    "mr": "संवेदनशील काळजी"
+  },
+  "We listen to your concerns with kindness, patience and understanding.": {
+    "hi": "हम आपकी चिंताओं को दयालुता, धैर्य और समझ से सुनते हैं।",
+    "mr": "आम्ही आपल्या समस्या आपुलकीने, संयमाने आणि समजून ऐकतो."
+  },
+  "Personal Attention": {
+    "hi": "व्यक्तिगत ध्यान",
+    "mr": "वैयक्तिक लक्ष"
+  },
+  "Individual consultations focused on your unique health needs.": {
+    "hi": "आपकी विशेष स्वास्थ्य आवश्यकताओं पर केंद्रित व्यक्तिगत परामर्श।",
+    "mr": "आपल्या विशिष्ट आरोग्य गरजांवर केंद्रित वैयक्तिक सल्लामसलत."
+  },
+  "Supportive Counselling": {
+    "hi": "सहायक काउंसलिंग",
+    "mr": "आधार देणारे समुपदेशन"
+  },
+  "A supportive space to discuss stress and emotional well-being.": {
+    "hi": "तनाव और भावनात्मक स्वास्थ्य पर चर्चा के लिए सहायक वातावरण।",
+    "mr": "तणाव व भावनिक आरोग्याविषयी चर्चा करण्यासाठी आधार देणारे वातावरण."
+  },
+  "Privacy & Respect": {
+    "hi": "गोपनीयता और सम्मान",
+    "mr": "गोपनीयता आणि आदर"
+  },
+  "Your personal information and concerns are treated with discretion and respect.": {
+    "hi": "आपकी निजी जानकारी और चिंताओं का गोपनीयता और सम्मान से ध्यान रखा जाता है।",
+    "mr": "आपली वैयक्तिक माहिती आणि समस्या गोपनीयतेने व आदराने हाताळल्या जातात."
+  },
+  "YOUR CARE JOURNEY": {
+    "hi": "आपकी देखभाल की यात्रा",
+    "mr": "आपल्या काळजीचा प्रवास"
+  },
+  "A simple path to your visit.": {
+    "hi": "आपकी मुलाकात के लिए सरल प्रक्रिया।",
+    "mr": "आपल्या भेटीसाठी सोपी प्रक्रिया."
+  },
+  "Know what to expect, from your first enquiry to your consultation.": {
+    "hi": "पहली पूछताछ से परामर्श तक की प्रक्रिया जानें।",
+    "mr": "पहिल्या चौकशीपासून सल्लामसलतीपर्यंतची प्रक्रिया जाणून घ्या."
+  },
+  "Book your visit": {
+    "hi": "अपनी मुलाकात बुक करें",
+    "mr": "आपली भेट ठरवा"
+  },
+  "Choose a preferred date and contact the clinic to confirm.": {
+    "hi": "पसंदीदा तारीख चुनें और पुष्टि के लिए क्लिनिक से संपर्क करें।",
+    "mr": "पसंतीची तारीख निवडा व खात्रीसाठी क्लिनिकशी संपर्क साधा."
+  },
+  "Meet your consultant": {
+    "hi": "अपनी परामर्शदाता से मिलें",
+    "mr": "आपल्या सल्लागारांना भेटा"
+  },
+  "Discuss your health history and questions in a respectful setting.": {
+    "hi": "सम्मानपूर्ण वातावरण में अपना स्वास्थ्य इतिहास और प्रश्न साझा करें।",
+    "mr": "आदरयुक्त वातावरणात आरोग्याचा इतिहास आणि प्रश्नांवर चर्चा करा."
+  },
+  "Plan your next steps": {
+    "hi": "अगले कदम तय करें",
+    "mr": "पुढील पावले ठरवा"
+  },
+  "Review the available options, their limitations and any referrals.": {
+    "hi": "उपलब्ध विकल्पों, उनकी सीमाओं और विशेषज्ञ रेफरल की समीक्षा करें।",
+    "mr": "उपलब्ध पर्याय, त्यांच्या मर्यादा आणि तज्ज्ञांकडे पाठवण्याची गरज तपासा."
+  },
+  "Prepare for your visit": {
+    "hi": "मुलाकात की तैयारी करें",
+    "mr": "भेटीची तयारी करा"
+  },
+  "OUR MISSION": {
+    "hi": "हमारा उद्देश्य",
+    "mr": "आमचे ध्येय"
+  },
+  "Your health matters.": {
+    "hi": "आपका स्वास्थ्य महत्वपूर्ण है।",
+    "mr": "आपले आरोग्य महत्त्वाचे आहे."
+  },
+  "Our aim is to help each patient lead a healthier life through appropriate medical guidance, health awareness and emotional support.": {
+    "hi": "हमारा उद्देश्य उचित चिकित्सा मार्गदर्शन, स्वास्थ्य जागरूकता और भावनात्मक सहयोग से प्रत्येक मरीज को स्वस्थ जीवन जीने में सहायता करना है।",
+    "mr": "योग्य वैद्यकीय मार्गदर्शन, आरोग्य जागरूकता आणि भावनिक आधाराद्वारे प्रत्येक रुग्णाला अधिक निरोगी जीवन जगण्यास मदत करणे हे आमचे ध्येय आहे."
+  },
+  "PATIENT INFORMATION": {
+    "hi": "मरीजों के लिए जानकारी",
+    "mr": "रुग्णांसाठी माहिती"
+  },
+  "Your questions, answered.": {
+    "hi": "आपके प्रश्नों के उत्तर।",
+    "mr": "आपल्या प्रश्नांची उत्तरे."
+  },
+  "Need a little more information? Contact our clinic directly.": {
+    "hi": "अधिक जानकारी चाहिए? सीधे हमारे क्लिनिक से संपर्क करें।",
+    "mr": "अधिक माहिती हवी आहे? आमच्या क्लिनिकशी थेट संपर्क साधा."
+  },
+  "Ask us on WhatsApp": {
+    "hi": "WhatsApp पर पूछें",
+    "mr": "WhatsApp वर विचारा"
+  },
+  "Ready to take the next step in your health?": {
+    "hi": "अपने स्वास्थ्य के लिए अगला कदम उठाने को तैयार हैं?",
+    "mr": "आपल्या आरोग्यासाठी पुढील पाऊल उचलण्यास तयार आहात?"
+  },
+  "Book a consultation with Dr. Rani Chaudhary.": {
+    "hi": "डॉ. रानी चौधरी से परामर्श बुक करें।",
+    "mr": "डॉ. राणी चौधरी यांच्याशी सल्लामसलत ठरवा."
+  },
+  "Kathora Road, Amravati": {
+    "hi": "कठोरा रोड, अमरावती",
+    "mr": "कठोरा रोड, अमरावती"
+  },
+  "Visit our clinic": {
+    "hi": "हमारे क्लिनिक आएँ",
+    "mr": "आमच्या क्लिनिकला भेट द्या"
+  },
+  "OUR SERVICES": {
+    "hi": "हमारी सेवाएँ",
+    "mr": "आमच्या सेवा"
+  },
+  "Consultation & counselling": {
+    "hi": "परामर्श और काउंसलिंग",
+    "mr": "सल्लामसलत व समुपदेशन"
+  },
+  "Find the right starting point for your visit.": {
+    "hi": "अपनी मुलाकात के लिए सही शुरुआत चुनें।",
+    "mr": "आपल्या भेटीसाठी योग्य सुरुवात निवडा."
+  },
+  "Explore service": {
+    "hi": "सेवा देखें",
+    "mr": "सेवा पहा"
+  },
+  "View all services & consultant": {
+    "hi": "सभी सेवाएँ और परामर्शदाता देखें",
+    "mr": "सर्व सेवा व सल्लागार पहा"
+  },
+  "All": {
+    "hi": "सभी",
+    "mr": "सर्व"
+  },
+  "Consultation": {
+    "hi": "परामर्श",
+    "mr": "सल्लामसलत"
+  },
+  "Counselling": {
+    "hi": "काउंसलिंग",
+    "mr": "समुपदेशन"
+  },
+  "Homeopathic consultation": {
+    "hi": "होम्योपैथिक परामर्श",
+    "mr": "होमिओपॅथिक सल्लामसलत"
+  },
+  "A conversation about your health history, concerns and available care options.": {
+    "hi": "आपके स्वास्थ्य इतिहास, चिंताओं और देखभाल के उपलब्ध विकल्पों पर चर्चा।",
+    "mr": "आपला आरोग्य इतिहास, समस्या आणि उपलब्ध काळजी पर्यायांवर चर्चा."
+  },
+  "Personal counselling": {
+    "hi": "व्यक्तिगत काउंसलिंग",
+    "mr": "वैयक्तिक समुपदेशन"
+  },
+  "Discuss personal challenges and ask about appropriate counselling support.": {
+    "hi": "व्यक्तिगत चुनौतियों पर चर्चा करें और उचित काउंसलिंग सहायता के बारे में पूछें।",
+    "mr": "वैयक्तिक अडचणींवर चर्चा करा आणि योग्य समुपदेशन मदतीविषयी विचारा."
+  },
+  "Stress & emotional well-being": {
+    "hi": "तनाव और भावनात्मक स्वास्थ्य",
+    "mr": "तणाव व भावनिक आरोग्य"
+  },
+  "Talk about stress, sleep and emotional concerns, and appropriate professional support.": {
+    "hi": "तनाव, नींद और भावनात्मक चिंताओं तथा उचित पेशेवर सहायता पर चर्चा करें।",
+    "mr": "तणाव, झोप, भावनिक समस्या आणि योग्य व्यावसायिक आधारावर चर्चा करा."
+  },
+  "Individual health guidance": {
+    "hi": "व्यक्तिगत स्वास्थ्य मार्गदर्शन",
+    "mr": "वैयक्तिक आरोग्य मार्गदर्शन"
+  },
+  "Discuss your questions and when to seek evidence-based medical care.": {
+    "hi": "अपने प्रश्नों और प्रमाण-आधारित चिकित्सा देखभाल कब लेनी है, इस पर चर्चा करें।",
+    "mr": "आपले प्रश्न आणि पुराव्याधारित वैद्यकीय उपचार कधी घ्यावेत यावर चर्चा करा."
+  },
+  "Our services & consultant": {
+    "hi": "हमारी सेवाएँ और परामर्शदाता",
+    "mr": "आमच्या सेवा व सल्लागार"
+  },
+  "Explore consultation and counselling offerings, and meet Dr. Rani Chaudhary.": {
+    "hi": "परामर्श और काउंसलिंग सेवाएँ जानें और डॉ. रानी चौधरी से मिलें।",
+    "mr": "सल्लामसलत व समुपदेशन सेवा जाणून घ्या आणि डॉ. राणी चौधरी यांना भेटा."
+  },
+  "Search services and concerns": {
+    "hi": "सेवाएँ और समस्याएँ खोजें",
+    "mr": "सेवा आणि समस्या शोधा"
+  },
+  "Search services or concerns…": {
+    "hi": "सेवाएँ या समस्याएँ खोजें…",
+    "mr": "सेवा किंवा समस्या शोधा…"
+  },
+  "Enquire": {
+    "hi": "पूछताछ करें",
+    "mr": "चौकशी करा"
+  },
+  "No matching services.": {
+    "hi": "कोई संबंधित सेवा नहीं मिली।",
+    "mr": "जुळणारी सेवा सापडली नाही."
+  },
+  "No matching health concerns.": {
+    "hi": "कोई संबंधित स्वास्थ्य समस्या नहीं मिली।",
+    "mr": "जुळणारी आरोग्य समस्या सापडली नाही."
+  },
+  "HEALTH CONCERNS": {
+    "hi": "स्वास्थ्य संबंधी समस्याएँ",
+    "mr": "आरोग्य समस्या"
+  },
+  "What would you like to discuss?": {
+    "hi": "आप किस विषय पर चर्चा करना चाहते हैं?",
+    "mr": "आपल्याला कोणत्या विषयावर चर्चा करायची आहे?"
+  },
+  "Illustrative health and consultation images.": {
+    "hi": "स्वास्थ्य और परामर्श के सांकेतिक चित्र।",
+    "mr": "आरोग्य व सल्लामसलतीची प्रातिनिधिक चित्रे."
+  },
+  "Concerns you can discuss": {
+    "hi": "जिन समस्याओं पर चर्चा कर सकते हैं",
+    "mr": "ज्या समस्यांवर चर्चा करू शकता"
+  },
+  "View details": {
+    "hi": "विवरण देखें",
+    "mr": "तपशील पहा"
+  },
+  "CONSULTATION AREA": {
+    "hi": "परामर्श क्षेत्र",
+    "mr": "सल्लामसलत क्षेत्र"
+  },
+  "BOOK APPOINTMENT": {
+    "hi": "अपॉइंटमेंट बुक करें",
+    "mr": "भेट ठरवा"
+  },
+  "Personalised consultation and professional guidance are available for these concerns.": {
+    "hi": "इन समस्याओं के लिए व्यक्तिगत परामर्श और पेशेवर मार्गदर्शन उपलब्ध है।",
+    "mr": "या समस्यांसाठी वैयक्तिक सल्लामसलत व व्यावसायिक मार्गदर्शन उपलब्ध आहे."
+  },
+  "If you would like to discuss any of the symptoms listed above, you can request an appointment for a detailed consultation and guidance.": {
+    "hi": "ऊपर बताए किसी भी लक्षण पर चर्चा के लिए विस्तृत परामर्श और मार्गदर्शन की अपॉइंटमेंट ले सकते हैं।",
+    "mr": "वरील कोणत्याही लक्षणाविषयी चर्चा करण्यासाठी सविस्तर सल्लामसलत व मार्गदर्शनाची भेट ठरवू शकता."
+  },
+  "← All consultation areas": {
+    "hi": "← सभी परामर्श क्षेत्र",
+    "mr": "← सर्व सल्लामसलत क्षेत्रे"
+  },
+  "Digestive problems": {
+    "hi": "पाचन संबंधी समस्याएँ",
+    "mr": "पचनाचे विकार"
+  },
+  "Piles, fissures and fistula": {
+    "hi": "बवासीर, फिशर और फिस्टुला",
+    "mr": "मूळव्याध, फिशर आणि भगंदर"
+  },
+  "Allergy concerns": {
+    "hi": "एलर्जी की समस्याएँ",
+    "mr": "अॅलर्जीच्या समस्या"
+  },
+  "Skin and hair concerns": {
+    "hi": "त्वचा और बालों की समस्याएँ",
+    "mr": "त्वचा आणि केसांच्या समस्या"
+  },
+  "Respiratory concerns": {
+    "hi": "श्वसन संबंधी समस्याएँ",
+    "mr": "श्वसनाच्या समस्या"
+  },
+  "Women’s health": {
+    "hi": "महिलाओं का स्वास्थ्य",
+    "mr": "महिलांचे आरोग्य"
+  },
+  "Children’s health": {
+    "hi": "बच्चों का स्वास्थ्य",
+    "mr": "बालआरोग्य"
+  },
+  "Bone and joint concerns": {
+    "hi": "हड्डियों और जोड़ों की समस्याएँ",
+    "mr": "हाडे व सांध्यांच्या समस्या"
+  },
+  "Kidney stones and urinary concerns": {
+    "hi": "किडनी स्टोन और मूत्र संबंधी समस्याएँ",
+    "mr": "मुतखडा आणि मूत्रविकार"
+  },
+  "Thyroid concerns": {
+    "hi": "थायरॉइड संबंधी समस्याएँ",
+    "mr": "थायरॉईडच्या समस्या"
+  },
+  "Mental health and counselling": {
+    "hi": "मानसिक स्वास्थ्य और काउंसलिंग",
+    "mr": "मानसिक आरोग्य व समुपदेशन"
+  },
+  "Discuss digestive symptoms, eating habits and appropriate medical care.": {
+    "hi": "पाचन के लक्षणों, खानपान और उचित चिकित्सा पर चर्चा करें।",
+    "mr": "पचनाची लक्षणे, आहाराच्या सवयी व योग्य वैद्यकीय काळजी यांवर चर्चा करा."
+  },
+  "Discuss pain, itching or other concerns around the anus, and arrange appropriate medical evaluation.": {
+    "hi": "गुदा के आसपास दर्द, खुजली या अन्य समस्याओं पर चर्चा और उचित चिकित्सा जांच की व्यवस्था करें।",
+    "mr": "गुदद्वाराभोवती वेदना, खाज किंवा इतर समस्या यांवर चर्चा व योग्य वैद्यकीय तपासणी करा."
+  },
+  "Discuss allergy symptoms and possible triggers with the clinician.": {
+    "hi": "एलर्जी के लक्षण और संभावित कारणों पर चिकित्सक से चर्चा करें।",
+    "mr": "अॅलर्जीची लक्षणे व संभाव्य कारणे यांवर डॉक्टरांशी चर्चा करा."
+  },
+  "Talk about skin changes and hair or scalp problems.": {
+    "hi": "त्वचा में बदलाव और बालों या सिर की त्वचा की समस्याओं पर चर्चा करें।",
+    "mr": "त्वचेतील बदल आणि केस किंवा टाळूच्या समस्यांवर चर्चा करा."
+  },
+  "Discuss recurring respiratory symptoms and the need for appropriate diagnosis or treatment.": {
+    "hi": "बार-बार होने वाले श्वसन लक्षणों और उचित निदान या उपचार की आवश्यकता पर चर्चा करें।",
+    "mr": "वारंवार होणारी श्वसन लक्षणे व योग्य निदान किंवा उपचारांची गरज यांवर चर्चा करा."
+  },
+  "Discuss menstrual and reproductive health concerns and specialist referrals when needed.": {
+    "hi": "मासिक धर्म और प्रजनन स्वास्थ्य तथा जरूरत पड़ने पर विशेषज्ञ रेफरल पर चर्चा करें।",
+    "mr": "मासिक पाळी व प्रजनन आरोग्य आणि गरजेनुसार तज्ज्ञांकडे पाठवण्याविषयी चर्चा करा."
+  },
+  "Discuss general child health concerns alongside appropriate paediatric care.": {
+    "hi": "उचित बाल चिकित्सा देखभाल के साथ बच्चों के सामान्य स्वास्थ्य पर चर्चा करें।",
+    "mr": "योग्य बालरोग उपचारांसोबत मुलांच्या सामान्य आरोग्य समस्यांवर चर्चा करा."
+  },
+  "Discuss pain, movement and bone or joint health.": {
+    "hi": "दर्द, गतिविधि और हड्डियों या जोड़ों के स्वास्थ्य पर चर्चा करें।",
+    "mr": "वेदना, हालचाल आणि हाडे किंवा सांध्यांच्या आरोग्यावर चर्चा करा."
+  },
+  "Discuss urinary symptoms and the need for medical tests or referral.": {
+    "hi": "मूत्र संबंधी लक्षणों और जांच या विशेषज्ञ रेफरल की आवश्यकता पर चर्चा करें।",
+    "mr": "मूत्रविकाराची लक्षणे आणि वैद्यकीय चाचणी किंवा तज्ज्ञांचा सल्ला यांवर चर्चा करा."
+  },
+  "Discuss thyroid symptoms and medical follow-up. Continue prescribed thyroid treatment unless your treating clinician advises otherwise.": {
+    "hi": "थायरॉइड के लक्षणों और फॉलो-अप पर चर्चा करें। चिकित्सक के निर्देश के बिना निर्धारित उपचार बंद न करें।",
+    "mr": "थायरॉईडची लक्षणे व वैद्यकीय पाठपुरावा यांवर चर्चा करा. उपचार करणाऱ्या डॉक्टरांच्या सल्ल्याशिवाय निर्धारित उपचार थांबवू नका."
+  },
+  "A space to discuss emotional concerns, coping strategies and appropriate mental health support.": {
+    "hi": "भावनात्मक चिंताओं, सामना करने के तरीकों और उचित मानसिक स्वास्थ्य सहायता पर चर्चा का स्थान।",
+    "mr": "भावनिक समस्या, त्यांना सामोरे जाण्याचे मार्ग आणि योग्य मानसिक आरोग्य मदतीवर चर्चा करण्याचे स्थान."
+  },
+  "Acidity and gas": {
+    "hi": "एसिडिटी और गैस",
+    "mr": "आम्लपित्त आणि गॅस"
+  },
+  "Indigestion": {
+    "hi": "अपच",
+    "mr": "अपचन"
+  },
+  "Constipation": {
+    "hi": "कब्ज",
+    "mr": "बद्धकोष्ठता"
+  },
+  "Diarrhoea": {
+    "hi": "दस्त",
+    "mr": "जुलाब"
+  },
+  "Stomach pain": {
+    "hi": "पेट दर्द",
+    "mr": "पोटदुखी"
+  },
+  "Poor appetite": {
+    "hi": "भूख कम लगना",
+    "mr": "भूक कमी लागणे"
+  },
+  "Acid reflux (GERD)": {
+    "hi": "एसिड रिफ्लक्स (GERD)",
+    "mr": "आम्ल उलट येणे (GERD)"
+  },
+  "Piles (haemorrhoids)": {
+    "hi": "बवासीर",
+    "mr": "मूळव्याध"
+  },
+  "Anal pain": {
+    "hi": "गुदा में दर्द",
+    "mr": "गुदद्वारातील वेदना"
+  },
+  "Bleeding": {
+    "hi": "रक्तस्राव",
+    "mr": "रक्तस्राव"
+  },
+  "Itching": {
+    "hi": "खुजली",
+    "mr": "खाज"
+  },
+  "Anal fissures": {
+    "hi": "गुदा में दरार",
+    "mr": "गुदद्वारातील भेगा"
+  },
+  "Fistula": {
+    "hi": "फिस्टुला",
+    "mr": "भगंदर"
+  },
+  "Runny nose": {
+    "hi": "नाक बहना",
+    "mr": "नाक वाहणे"
+  },
+  "Sneezing": {
+    "hi": "छींक आना",
+    "mr": "शिंका येणे"
+  },
+  "Itchy eyes": {
+    "hi": "आँखों में खुजली",
+    "mr": "डोळ्यांना खाज"
+  },
+  "Skin allergies": {
+    "hi": "त्वचा की एलर्जी",
+    "mr": "त्वचेची अॅलर्जी"
+  },
+  "Food allergy reactions": {
+    "hi": "खाद्य एलर्जी प्रतिक्रिया",
+    "mr": "अन्नाच्या अॅलर्जीची प्रतिक्रिया"
+  },
+  "Acne": {
+    "hi": "मुहाँसे",
+    "mr": "मुरुम"
+  },
+  "Eczema": {
+    "hi": "एक्जिमा",
+    "mr": "एक्झिमा"
+  },
+  "Psoriasis": {
+    "hi": "सोरायसिस",
+    "mr": "सोरायसिस"
+  },
+  "Itchy skin": {
+    "hi": "त्वचा में खुजली",
+    "mr": "त्वचेला खाज"
+  },
+  "Hair loss": {
+    "hi": "बाल झड़ना",
+    "mr": "केस गळणे"
+  },
+  "Dandruff": {
+    "hi": "रूसी",
+    "mr": "कोंडा"
+  },
+  "Cold and cough": {
+    "hi": "सर्दी और खाँसी",
+    "mr": "सर्दी आणि खोकला"
+  },
+  "Asthma": {
+    "hi": "दमा",
+    "mr": "दमा"
+  },
+  "Bronchitis": {
+    "hi": "ब्रोंकाइटिस",
+    "mr": "ब्राँकायटिस"
+  },
+  "Sinusitis": {
+    "hi": "साइनसाइटिस",
+    "mr": "सायनसायटिस"
+  },
+  "Recurring respiratory symptoms": {
+    "hi": "बार-बार श्वसन लक्षण",
+    "mr": "वारंवार श्वसनाची लक्षणे"
+  },
+  "Irregular periods": {
+    "hi": "अनियमित मासिक धर्म",
+    "mr": "अनियमित मासिक पाळी"
+  },
+  "Period pain": {
+    "hi": "मासिक धर्म में दर्द",
+    "mr": "पाळीतील वेदना"
+  },
+  "Premenstrual symptoms (PMS)": {
+    "hi": "मासिक धर्म पूर्व लक्षण (PMS)",
+    "mr": "पाळीपूर्व लक्षणे (PMS)"
+  },
+  "Menopause": {
+    "hi": "रजोनिवृत्ति",
+    "mr": "रजोनिवृत्ती"
+  },
+  "Infertility and fertility guidance": {
+    "hi": "बांझपन और प्रजनन मार्गदर्शन",
+    "mr": "वंध्यत्व व प्रजनन मार्गदर्शन"
+  },
+  "Fever": {
+    "hi": "बुखार",
+    "mr": "ताप"
+  },
+  "Teething concerns": {
+    "hi": "दाँत निकलने की समस्याएँ",
+    "mr": "दात येण्याच्या समस्या"
+  },
+  "General child health": {
+    "hi": "बच्चों का सामान्य स्वास्थ्य",
+    "mr": "मुलांचे सामान्य आरोग्य"
+  },
+  "Knee pain": {
+    "hi": "घुटने का दर्द",
+    "mr": "गुडघेदुखी"
+  },
+  "Back pain": {
+    "hi": "पीठ दर्द",
+    "mr": "पाठदुखी"
+  },
+  "Neck pain": {
+    "hi": "गर्दन दर्द",
+    "mr": "मानदुखी"
+  },
+  "Arthritis": {
+    "hi": "गठिया",
+    "mr": "संधिवात"
+  },
+  "Joint pain": {
+    "hi": "जोड़ों में दर्द",
+    "mr": "सांधेदुखी"
+  },
+  "Bone health concerns": {
+    "hi": "हड्डियों के स्वास्थ्य की समस्याएँ",
+    "mr": "हाडांच्या आरोग्य समस्या"
+  },
+  "Kidney stones": {
+    "hi": "किडनी स्टोन",
+    "mr": "मुतखडा"
+  },
+  "Burning while passing urine": {
+    "hi": "पेशाब में जलन",
+    "mr": "लघवी करताना जळजळ"
+  },
+  "Frequent urination": {
+    "hi": "बार-बार पेशाब",
+    "mr": "वारंवार लघवी"
+  },
+  "Urinary tract concerns": {
+    "hi": "मूत्रमार्ग की समस्याएँ",
+    "mr": "मूत्रमार्गाच्या समस्या"
+  },
+  "Overactive thyroid": {
+    "hi": "अधिक सक्रिय थायरॉइड",
+    "mr": "अतिसक्रिय थायरॉईड"
+  },
+  "Underactive thyroid": {
+    "hi": "कम सक्रिय थायरॉइड",
+    "mr": "अल्पसक्रिय थायरॉईड"
+  },
+  "Weight changes": {
+    "hi": "वजन में बदलाव",
+    "mr": "वजनातील बदल"
+  },
+  "Tiredness": {
+    "hi": "थकान",
+    "mr": "थकवा"
+  },
+  "Related symptoms": {
+    "hi": "संबंधित लक्षण",
+    "mr": "संबंधित लक्षणे"
+  },
+  "Stress": {
+    "hi": "तनाव",
+    "mr": "तणाव"
+  },
+  "Anxiety": {
+    "hi": "चिंता",
+    "mr": "चिंता"
+  },
+  "Depression": {
+    "hi": "अवसाद",
+    "mr": "नैराश्य"
+  },
+  "Sleep difficulties": {
+    "hi": "नींद की समस्या",
+    "mr": "झोपेच्या समस्या"
+  },
+  "Irritability": {
+    "hi": "चिड़चिड़ापन",
+    "mr": "चिडचिड"
+  },
+  "Emotional difficulties": {
+    "hi": "भावनात्मक कठिनाइयाँ",
+    "mr": "भावनिक अडचणी"
+  },
+  "Mental health guidance": {
+    "hi": "मानसिक स्वास्थ्य मार्गदर्शन",
+    "mr": "मानसिक आरोग्य मार्गदर्शन"
+  },
+  "SHREE HOMEO CARE & COUNSELLING CENTRE": {
+    "hi": "श्री होमियो केयर एवं काउंसलिंग सेंटर",
+    "mr": "श्री होमिओ केअर व समुपदेशन केंद्र"
+  },
+  "SHREE HOMEO CARE & COUNSELLING CENTRE · AMRAVATI": {
+    "hi": "श्री होमियो केयर एवं काउंसलिंग सेंटर · अमरावती",
+    "mr": "श्री होमिओ केअर व समुपदेशन केंद्र · अमरावती"
+  },
+  "Shree Homeo Care & Counselling Centre": {
+    "hi": "श्री होमियो केयर एवं काउंसलिंग सेंटर",
+    "mr": "श्री होमिओ केअर व समुपदेशन केंद्र"
+  },
+  "Shree Homeo Care": {
+    "hi": "श्री होमियो केयर",
+    "mr": "श्री होमिओ केअर"
+  },
+  "Dr. Rani Chaudhary": {
+    "hi": "डॉ. रानी चौधरी",
+    "mr": "डॉ. राणी चौधरी"
+  },
+  "MEET YOUR DOCTOR": {
+    "hi": "अपने डॉक्टर से मिलें",
+    "mr": "आपल्या डॉक्टरांना भेटा"
+  },
+  "Meet Our Consultant": {
+    "hi": "हमारी परामर्शदाता से मिलें",
+    "mr": "आमच्या सल्लागारांना भेटा"
+  },
+  "Meet our consultant": {
+    "hi": "हमारी परामर्शदाता से मिलें",
+    "mr": "आमच्या सल्लागारांना भेटा"
+  },
+  "Over 18 years of professional experience": {
+    "hi": "18 वर्षों से अधिक का पेशेवर अनुभव",
+    "mr": "१८ वर्षांहून अधिक व्यावसायिक अनुभव"
+  },
+  "Years of professional experience": {
+    "hi": "वर्षों का पेशेवर अनुभव",
+    "mr": "वर्षांचा व्यावसायिक अनुभव"
+  },
+  "More": {
+    "hi": "अधिक",
+    "mr": "अधिक"
+  },
+  "Dr. Rani Chaudhary offers homeopathic consultations, individual health guidance and counselling in Amravati, with experience in women’s health, stress and emotional concerns.": {
+    "hi": "डॉ. रानी चौधरी अमरावती में होम्योपैथिक परामर्श, व्यक्तिगत स्वास्थ्य मार्गदर्शन और काउंसलिंग देती हैं। उन्हें महिला स्वास्थ्य, तनाव और भावनात्मक समस्याओं का अनुभव है।",
+    "mr": "डॉ. राणी चौधरी अमरावती येथे होमिओपॅथिक सल्लामसलत, वैयक्तिक आरोग्य मार्गदर्शन व समुपदेशन देतात. त्यांना महिला आरोग्य, तणाव व भावनिक समस्यांचा अनुभव आहे."
+  },
+  "Dr. Rani Chaudhary has worked as a homeopath and counsellor since 2007. She has experience listening to patients, understanding their health concerns and providing medical advice, guidance and counselling.": {
+    "hi": "डॉ. रानी चौधरी 2007 से होम्योपैथ और काउंसलर के रूप में कार्यरत हैं। उन्हें मरीजों की बात सुनने, उनकी स्वास्थ्य समस्याओं को समझने और चिकित्सा सलाह, मार्गदर्शन तथा काउंसलिंग देने का अनुभव है।",
+    "mr": "डॉ. राणी चौधरी २००७ पासून होमिओपॅथ व समुपदेशक म्हणून कार्यरत आहेत. रुग्णांचे ऐकून घेणे, त्यांच्या आरोग्य समस्या समजून घेणे आणि वैद्यकीय सल्ला, मार्गदर्शन व समुपदेशन देण्याचा त्यांना अनुभव आहे."
+  },
+  "At Shree Homeo Care & Counselling Centre, she offers individual consultations, guidance on women’s health and counselling for stress and emotional concerns. Patients can discuss their medical history, follow-up visits and appropriate referrals.": {
+    "hi": "श्री होमियो केयर में वे व्यक्तिगत परामर्श, महिला स्वास्थ्य मार्गदर्शन और तनाव व भावनात्मक चिंताओं के लिए काउंसलिंग देती हैं। मरीज चिकित्सा इतिहास, अगली मुलाकात और उचित रेफरल पर चर्चा कर सकते हैं।",
+    "mr": "श्री होमिओ केअर येथे त्या वैयक्तिक सल्लामसलत, महिला आरोग्य मार्गदर्शन आणि तणाव व भावनिक समस्यांसाठी समुपदेशन देतात. रुग्ण वैद्यकीय इतिहास, पुढील भेटी आणि योग्य तज्ज्ञांचा सल्ला यांवर चर्चा करू शकतात."
+  },
+  "Clinic email": {
+    "hi": "क्लिनिक ईमेल",
+    "mr": "क्लिनिक ईमेल"
+  },
+  "Contact clinic": {
+    "hi": "क्लिनिक से संपर्क करें",
+    "mr": "क्लिनिकशी संपर्क साधा"
+  },
+  "QUALIFICATIONS & EXPERIENCE": {
+    "hi": "योग्यता और अनुभव",
+    "mr": "पात्रता व अनुभव"
+  },
+  "Education and professional background": {
+    "hi": "शिक्षा और पेशेवर पृष्ठभूमि",
+    "mr": "शिक्षण आणि व्यावसायिक पार्श्वभूमी"
+  },
+  "Education": {
+    "hi": "शिक्षा",
+    "mr": "शिक्षण"
+  },
+  "Professional certificates": {
+    "hi": "पेशेवर प्रमाणपत्र",
+    "mr": "व्यावसायिक प्रमाणपत्रे"
+  },
+  "Professional experience": {
+    "hi": "पेशेवर अनुभव",
+    "mr": "व्यावसायिक अनुभव"
+  },
+  "Bachelor of Homeopathic Medicine and Surgery (BHMS)": {
+    "hi": "होम्योपैथिक मेडिसिन एवं सर्जरी स्नातक (BHMS)",
+    "mr": "होमिओपॅथिक मेडिसिन आणि सर्जरी पदवी (BHMS)"
+  },
+  "Maharashtra University of Health Sciences (MUHS), Nashik": {
+    "hi": "महाराष्ट्र स्वास्थ्य विज्ञान विश्वविद्यालय (MUHS), नाशिक",
+    "mr": "महाराष्ट्र आरोग्य विज्ञान विद्यापीठ (MUHS), नाशिक"
+  },
+  "Certificate in Guidance Course – counselling training": {
+    "hi": "मार्गदर्शन पाठ्यक्रम प्रमाणपत्र – काउंसलिंग प्रशिक्षण",
+    "mr": "मार्गदर्शन अभ्यासक्रम प्रमाणपत्र – समुपदेशन प्रशिक्षण"
+  },
+  "Practising in homeopathy since 2007": {
+    "hi": "2007 से होम्योपैथी में कार्यरत",
+    "mr": "२००७ पासून होमिओपॅथीमध्ये कार्यरत"
+  },
+  "Homeopathic consultation and patient guidance": {
+    "hi": "होम्योपैथिक परामर्श और मरीज मार्गदर्शन",
+    "mr": "होमिओपॅथिक सल्लामसलत व रुग्ण मार्गदर्शन"
+  },
+  "Guidance on women’s health concerns": {
+    "hi": "महिला स्वास्थ्य समस्याओं पर मार्गदर्शन",
+    "mr": "महिला आरोग्य समस्यांवर मार्गदर्शन"
+  },
+  "Counselling for stress and emotional concerns": {
+    "hi": "तनाव और भावनात्मक चिंताओं के लिए काउंसलिंग",
+    "mr": "तणाव व भावनिक समस्यांसाठी समुपदेशन"
+  },
+  "Individual health advice and guidance based on patient needs": {
+    "hi": "मरीज की जरूरत के अनुसार व्यक्तिगत स्वास्थ्य सलाह और मार्गदर्शन",
+    "mr": "रुग्णांच्या गरजेनुसार वैयक्तिक आरोग्य सल्ला व मार्गदर्शन"
+  },
+  "Care that understands you, not just your symptoms.": {
+    "hi": "देखभाल जो आपको समझे, केवल आपके लक्षणों को नहीं।",
+    "mr": "केवळ लक्षणे नव्हे, तर आपल्याला समजून घेणारी काळजी."
+  },
+  "Personalised homeopathic consultations and supportive counselling in Amravati.": {
+    "hi": "अमरावती में व्यक्तिगत होम्योपैथिक परामर्श और सहायक काउंसलिंग।",
+    "mr": "अमरावतीमध्ये वैयक्तिक होमिओपॅथिक सल्लामसलत व आधार देणारे समुपदेशन."
+  },
+  "OUR CLINIC": {
+    "hi": "हमारा क्लिनिक",
+    "mr": "आमचे क्लिनिक"
+  },
+  "A welcoming space for your health": {
+    "hi": "आपके स्वास्थ्य के लिए स्वागतपूर्ण स्थान",
+    "mr": "आपल्या आरोग्यासाठी स्वागतशील जागा"
+  },
+  "Shree Homeo Care & Counselling Centre offers homeopathic consultations and supportive counselling in Amravati. We take time to listen to your health concerns, understand your medical history and discuss your individual needs. Our approach combines personalised homeopathic consultation with compassionate counselling, practical health guidance and referral to appropriate medical care when needed.": {
+    "hi": "श्री होमियो केयर अमरावती में होम्योपैथिक परामर्श और सहायक काउंसलिंग प्रदान करता है। हम आपकी स्वास्थ्य समस्याएँ सुनते हैं, चिकित्सा इतिहास समझते हैं और व्यक्तिगत जरूरतों पर चर्चा करते हैं। हमारे दृष्टिकोण में व्यक्तिगत परामर्श, संवेदनशील काउंसलिंग, व्यावहारिक स्वास्थ्य मार्गदर्शन और जरूरत पड़ने पर उचित चिकित्सा रेफरल शामिल हैं।",
+    "mr": "श्री होमिओ केअर अमरावती येथे होमिओपॅथिक सल्लामसलत व आधार देणारे समुपदेशन उपलब्ध आहे. आम्ही आपल्या आरोग्य समस्या ऐकतो, वैद्यकीय इतिहास समजून घेतो व वैयक्तिक गरजांवर चर्चा करतो. आमच्या दृष्टिकोनात वैयक्तिक सल्लामसलत, संवेदनशील समुपदेशन, व्यावहारिक आरोग्य मार्गदर्शन व गरजेनुसार योग्य वैद्यकीय सेवेकडे पाठवणे समाविष्ट आहे."
+  },
+  "Explore our services": {
+    "hi": "हमारी सेवाएँ देखें",
+    "mr": "आमच्या सेवा पहा"
+  },
+  "OUR APPROACH": {
+    "hi": "हमारा दृष्टिकोण",
+    "mr": "आमचा दृष्टिकोन"
+  },
+  "Care built around you": {
+    "hi": "आपकी जरूरतों के अनुसार देखभाल",
+    "mr": "आपल्या गरजांनुसार काळजी"
+  },
+  "Personal guidance": {
+    "hi": "व्यक्तिगत मार्गदर्शन",
+    "mr": "वैयक्तिक मार्गदर्शन"
+  },
+  "We listen to each patient and discuss individual health needs.": {
+    "hi": "हम हर मरीज की बात सुनते हैं और व्यक्तिगत स्वास्थ्य जरूरतों पर चर्चा करते हैं।",
+    "mr": "आम्ही प्रत्येक रुग्णाचे ऐकतो व वैयक्तिक आरोग्य गरजांवर चर्चा करतो."
+  },
+  "Appropriate medical advice": {
+    "hi": "उचित चिकित्सा सलाह",
+    "mr": "योग्य वैद्यकीय सल्ला"
+  },
+  "Understand your health concerns and the next steps in care.": {
+    "hi": "स्वास्थ्य समस्याएँ और देखभाल के अगले कदम समझें।",
+    "mr": "आरोग्य समस्या आणि काळजीची पुढील पावले समजून घ्या."
+  },
+  "Women and children": {
+    "hi": "महिलाएँ और बच्चे",
+    "mr": "महिला आणि मुले"
+  },
+  "Health guidance for women and families, with specialist care when needed.": {
+    "hi": "महिलाओं और परिवारों के लिए स्वास्थ्य मार्गदर्शन, जरूरत पर विशेषज्ञ देखभाल।",
+    "mr": "महिला व कुटुंबांसाठी आरोग्य मार्गदर्शन, गरजेनुसार तज्ज्ञांची काळजी."
+  },
+  "Supportive conversations about stress and emotional well-being.": {
+    "hi": "तनाव और भावनात्मक स्वास्थ्य पर सहायक बातचीत।",
+    "mr": "तणाव व भावनिक आरोग्याविषयी आधार देणारा संवाद."
+  },
+  "Specialist referrals": {
+    "hi": "विशेषज्ञ के लिए रेफरल",
+    "mr": "तज्ज्ञांकडे पाठवणे"
+  },
+  "Referral to appropriate medical specialists when necessary.": {
+    "hi": "जरूरत पड़ने पर उचित चिकित्सा विशेषज्ञ के पास भेजना।",
+    "mr": "गरजेनुसार योग्य वैद्यकीय तज्ज्ञांकडे पाठवणे."
+  },
+  "WHAT TO EXPECT": {
+    "hi": "क्या अपेक्षा करें",
+    "mr": "काय अपेक्षित आहे"
+  },
+  "Four steps to prepare for a visit": {
+    "hi": "मुलाकात की तैयारी के चार कदम",
+    "mr": "भेटीच्या तयारीची चार पावले"
+  },
+  "Gather relevant medical records, medication details and questions.": {
+    "hi": "संबंधित चिकित्सा रिकॉर्ड, दवा विवरण और प्रश्न तैयार रखें।",
+    "mr": "संबंधित वैद्यकीय अहवाल, औषधांची माहिती व प्रश्न तयार ठेवा."
+  },
+  "Discuss your concerns": {
+    "hi": "अपनी समस्याओं पर चर्चा करें",
+    "mr": "आपल्या समस्यांवर चर्चा करा"
+  },
+  "Talk through your health history and goals with a qualified clinician.": {
+    "hi": "योग्य चिकित्सक के साथ अपने स्वास्थ्य इतिहास और लक्ष्यों पर चर्चा करें।",
+    "mr": "पात्र डॉक्टरांशी आरोग्य इतिहास व उद्दिष्टांवर चर्चा करा."
+  },
+  "Review the options": {
+    "hi": "विकल्पों की समीक्षा करें",
+    "mr": "पर्यायांचा आढावा घ्या"
+  },
+  "Ask about evidence, potential risks and appropriate next steps.": {
+    "hi": "प्रमाण, संभावित जोखिम और उचित अगले कदम के बारे में पूछें।",
+    "mr": "पुरावे, संभाव्य धोके आणि योग्य पुढील पावले यांबद्दल विचारा."
+  },
+  "Plan follow-up": {
+    "hi": "फॉलो-अप की योजना",
+    "mr": "पुढील भेटीचे नियोजन"
+  },
+  "Clarify when to seek follow-up or other medical attention.": {
+    "hi": "स्पष्ट करें कि फॉलो-अप या अन्य चिकित्सा सहायता कब लें।",
+    "mr": "पुढील भेट किंवा इतर वैद्यकीय मदत कधी घ्यावी हे स्पष्ट करा."
+  },
+  "COMMON QUESTIONS": {
+    "hi": "सामान्य प्रश्न",
+    "mr": "सामान्य प्रश्न"
+  },
+  "Frequently asked questions": {
+    "hi": "अक्सर पूछे जाने वाले प्रश्न",
+    "mr": "वारंवार विचारले जाणारे प्रश्न"
+  },
+  "Useful information before contacting the clinic.": {
+    "hi": "क्लिनिक से संपर्क करने से पहले उपयोगी जानकारी।",
+    "mr": "क्लिनिकशी संपर्क करण्यापूर्वी उपयुक्त माहिती."
+  },
+  "How can I book an appointment?": {
+    "hi": "मैं अपॉइंटमेंट कैसे बुक कर सकता हूँ?",
+    "mr": "मी भेटीची वेळ कशी ठरवू शकतो?"
+  },
+  "You can request an appointment through our appointment page, call +91 8308344133 or contact us on WhatsApp. Your appointment is confirmed once the clinic replies.": {
+    "hi": "आप अपॉइंटमेंट पेज से अनुरोध कर सकते हैं, +91 8308344133 पर कॉल करें या WhatsApp से संपर्क करें। क्लिनिक की प्रतिक्रिया के बाद अपॉइंटमेंट की पुष्टि होती है।",
+    "mr": "आपण अपॉइंटमेंट पृष्ठावरून विनंती करू शकता, +91 8308344133 वर कॉल करा किंवा WhatsApp वर संपर्क साधा. क्लिनिकच्या प्रतिसादानंतर भेट निश्चित होते."
+  },
+  "Where is the clinic located?": {
+    "hi": "क्लिनिक कहाँ है?",
+    "mr": "क्लिनिक कुठे आहे?"
+  },
+  "Our clinic address is Shree Homeo Clinic, Kathora Rd, near Shree Gajannan Temple, Siddhivinayak Nagar, Amravati, Maharashtra 444604. Visit the Contact page for Google Maps and directions.": {
+    "hi": "क्लिनिक का पता श्री होमियो क्लिनिक, कठोरा रोड, श्री गजानन मंदिर के पास, सिद्धिविनायक नगर, अमरावती, महाराष्ट्र 444604 है। Google Maps और दिशा के लिए संपर्क पेज देखें।",
+    "mr": "क्लिनिकचा पत्ता श्री होमिओ क्लिनिक, कठोरा रोड, श्री गजानन मंदिराजवळ, सिद्धिविनायक नगर, अमरावती, महाराष्ट्र ४४४६०४ आहे. Google Maps व मार्गासाठी संपर्क पृष्ठ पहा."
+  },
+  "Is counselling available at the clinic?": {
+    "hi": "क्या क्लिनिक में काउंसलिंग उपलब्ध है?",
+    "mr": "क्लिनिकमध्ये समुपदेशन उपलब्ध आहे का?"
+  },
+  "Yes. Dr. Rani Chaudhary offers counselling for stress, emotional concerns and personal challenges. Contact the clinic to discuss your needs and confirm availability.": {
+    "hi": "हाँ। डॉ. रानी चौधरी तनाव, भावनात्मक समस्याओं और व्यक्तिगत चुनौतियों के लिए काउंसलिंग देती हैं। अपनी जरूरतों और उपलब्धता के लिए क्लिनिक से संपर्क करें।",
+    "mr": "होय. डॉ. राणी चौधरी तणाव, भावनिक समस्या आणि वैयक्तिक अडचणींसाठी समुपदेशन देतात. आपल्या गरजा व उपलब्धतेसाठी क्लिनिकशी संपर्क साधा."
+  },
+  "What can I expect during a consultation?": {
+    "hi": "परामर्श के दौरान क्या अपेक्षा कर सकता हूँ?",
+    "mr": "सल्लामसलतीदरम्यान काय अपेक्षित आहे?"
+  },
+  "The consultant will listen to your concerns, discuss your medical history and review appropriate next steps. Bring any relevant medical reports and a list of your current medicines. Continue prescribed treatment unless your treating clinician advises otherwise.": {
+    "hi": "परामर्शदाता आपकी समस्याएँ सुनेंगी, चिकित्सा इतिहास पर चर्चा करेंगी और उचित अगले कदमों की समीक्षा करेंगी। संबंधित रिपोर्ट और वर्तमान दवाओं की सूची लाएँ। चिकित्सक के निर्देश के बिना निर्धारित उपचार बंद न करें।",
+    "mr": "सल्लागार आपल्या समस्या ऐकतील, वैद्यकीय इतिहासावर चर्चा करतील आणि योग्य पुढील पावले तपासतील. संबंधित अहवाल व सध्याच्या औषधांची यादी आणा. उपचार करणाऱ्या डॉक्टरांच्या सल्ल्याशिवाय निर्धारित उपचार थांबवू नका."
+  },
+  "Homeopathy has not been shown to effectively treat specific health conditions and should not replace evidence-based diagnosis or treatment.": {
+    "hi": "होम्योपैथी को विशिष्ट स्वास्थ्य स्थितियों के प्रभावी उपचार के रूप में प्रमाणित नहीं किया गया है और यह प्रमाण-आधारित निदान या उपचार का विकल्प नहीं है।",
+    "mr": "विशिष्ट आरोग्य स्थितींवर होमिओपॅथी प्रभावी असल्याचे सिद्ध झालेले नाही; ती पुराव्याधारित निदान किंवा उपचारांची जागा घेऊ नये."
+  },
+  "PLAN YOUR NEXT STEP": {
+    "hi": "अपना अगला कदम तय करें",
+    "mr": "आपले पुढील पाऊल ठरवा"
+  },
+  "Have questions before your visit?": {
+    "hi": "मुलाकात से पहले प्रश्न हैं?",
+    "mr": "भेटीपूर्वी प्रश्न आहेत का?"
+  },
+  "Explore the appointment process or find clinic contact information.": {
+    "hi": "अपॉइंटमेंट की प्रक्रिया या क्लिनिक की संपर्क जानकारी देखें।",
+    "mr": "भेटीची प्रक्रिया किंवा क्लिनिकची संपर्क माहिती पहा."
+  },
+  "CONTACT US": {
+    "hi": "संपर्क करें",
+    "mr": "संपर्क साधा"
+  },
+  "Contact & Appointment": {
+    "hi": "संपर्क और अपॉइंटमेंट",
+    "mr": "संपर्क आणि भेट"
+  },
+  "Speak with our clinic to arrange a consultation or plan your visit.": {
+    "hi": "परामर्श या मुलाकात तय करने के लिए क्लिनिक से बात करें।",
+    "mr": "सल्लामसलत किंवा भेट ठरवण्यासाठी क्लिनिकशी संपर्क साधा."
+  },
+  "Get in touch": {
+    "hi": "संपर्क में रहें",
+    "mr": "संपर्क साधा"
+  },
+  "Clinic address": {
+    "hi": "क्लिनिक का पता",
+    "mr": "क्लिनिकचा पत्ता"
+  },
+  "Phone": {
+    "hi": "फोन",
+    "mr": "फोन"
+  },
+  "Email": {
+    "hi": "ईमेल",
+    "mr": "ईमेल"
+  },
+  "Consultation hours": {
+    "hi": "परामर्श का समय",
+    "mr": "सल्लामसलतीच्या वेळा"
+  },
+  "Monday – Saturday": {
+    "hi": "सोमवार – शनिवार",
+    "mr": "सोमवार – शनिवार"
+  },
+  "Sunday": {
+    "hi": "रविवार",
+    "mr": "रविवार"
+  },
+  "Confirm by phone": {
+    "hi": "फोन पर पुष्टि करें",
+    "mr": "फोनवर खात्री करा"
+  },
+  "WhatsApp us": {
+    "hi": "WhatsApp पर संपर्क करें",
+    "mr": "WhatsApp वर संपर्क साधा"
+  },
+  "Lock map": {
+    "hi": "नक्शा लॉक करें",
+    "mr": "नकाशा लॉक करा"
+  },
+  "Explore map": {
+    "hi": "नक्शा देखें",
+    "mr": "नकाशा पहा"
+  },
+  "Open in Google Maps": {
+    "hi": "Google Maps में खोलें",
+    "mr": "Google Maps मध्ये उघडा"
+  },
+  "Get directions": {
+    "hi": "रास्ता देखें",
+    "mr": "मार्ग पहा"
+  },
+  "APPOINTMENT ENQUIRY": {
+    "hi": "अपॉइंटमेंट की पूछताछ",
+    "mr": "भेटीची चौकशी"
+  },
+  "Request an appointment with": {
+    "hi": "अपॉइंटमेंट का अनुरोध करें:",
+    "mr": "भेटीची विनंती करा:"
+  },
+  "in three simple steps.": {
+    "hi": "तीन आसान चरणों में।",
+    "mr": "तीन सोप्या टप्प्यांत."
+  },
+  "Call clinic": {
+    "hi": "क्लिनिक को कॉल करें",
+    "mr": "क्लिनिकला कॉल करा"
+  },
+  "How to book an appointment": {
+    "hi": "अपॉइंटमेंट कैसे बुक करें",
+    "mr": "भेटीची वेळ कशी ठरवावी"
+  },
+  "Choose WhatsApp or Call": {
+    "hi": "WhatsApp या कॉल चुनें",
+    "mr": "WhatsApp किंवा कॉल निवडा"
+  },
+  "Open WhatsApp or call the clinic.": {
+    "hi": "WhatsApp खोलें या क्लिनिक को कॉल करें।",
+    "mr": "WhatsApp उघडा किंवा क्लिनिकला कॉल करा."
+  },
+  "Send your appointment request": {
+    "hi": "अपॉइंटमेंट अनुरोध भेजें",
+    "mr": "भेटीची विनंती पाठवा"
+  },
+  "Review the pre-filled message and tap Send.": {
+    "hi": "पहले से भरा संदेश देखें और भेजें दबाएँ।",
+    "mr": "तयार संदेश तपासा आणि पाठवा दाबा."
+  },
+  "Confirm your visit": {
+    "hi": "अपनी मुलाकात की पुष्टि करें",
+    "mr": "भेटीची खात्री करा"
+  },
+  "Wait for the clinic to confirm your visit.": {
+    "hi": "क्लिनिक की पुष्टि की प्रतीक्षा करें।",
+    "mr": "क्लिनिकच्या पुष्टीची प्रतीक्षा करा."
+  },
+  "Mon–Sat: 11 AM–2 PM & 6 PM–9 PM": {
+    "hi": "सोम–शनि: सुबह 11–दोपहर 2 और शाम 6–रात 9",
+    "mr": "सोम–शनि: सकाळी ११–दुपारी २ व संध्याकाळी ६–रात्री ९"
+  },
+  "Sunday: Please confirm by phone.": {
+    "hi": "रविवार: कृपया फोन पर पुष्टि करें।",
+    "mr": "रविवार: कृपया फोनवर खात्री करा."
+  },
+  "WHATSAPP CHAT PREVIEW": {
+    "hi": "WHATSAPP चैट का पूर्वावलोकन",
+    "mr": "WHATSAPP चॅटचे पूर्वावलोकन"
+  },
+  "Replay demo": {
+    "hi": "डेमो फिर देखें",
+    "mr": "डेमो पुन्हा पहा"
+  },
+  "Example clinic chat": {
+    "hi": "क्लिनिक चैट का उदाहरण",
+    "mr": "क्लिनिक चॅटचे उदाहरण"
+  },
+  "Appointment enquiry · Demo": {
+    "hi": "अपॉइंटमेंट पूछताछ · डेमो",
+    "mr": "भेटीची चौकशी · डेमो"
+  },
+  "This is a preview. No real message is sent here.": {
+    "hi": "यह पूर्वावलोकन है। यहाँ कोई वास्तविक संदेश नहीं भेजा जाता।",
+    "mr": "हे पूर्वावलोकन आहे. येथे प्रत्यक्ष संदेश पाठवला जात नाही."
+  },
+  "Example sent": {
+    "hi": "उदाहरण भेजा गया",
+    "mr": "नमुना पाठवला"
+  },
+  "Demo complete. In WhatsApp, wait for the clinic to confirm your appointment.": {
+    "hi": "डेमो पूरा। WhatsApp में क्लिनिक की पुष्टि की प्रतीक्षा करें।",
+    "mr": "डेमो पूर्ण. WhatsApp मध्ये क्लिनिकच्या पुष्टीची प्रतीक्षा करा."
+  },
+  "Your appointment message is ready below. Try the Send button to see how it looks in chat.": {
+    "hi": "आपका संदेश नीचे तैयार है। चैट में देखने के लिए भेजें बटन दबाएँ।",
+    "mr": "आपला संदेश खाली तयार आहे. चॅटमध्ये कसा दिसतो हे पाहण्यासाठी पाठवा बटण दाबा."
+  },
+  "Message": {
+    "hi": "संदेश",
+    "mr": "संदेश"
+  },
+  "Your appointment is confirmed only after the clinic responds. Please avoid sharing private medical information in your initial message. For a medical emergency, seek urgent medical care.": {
+    "hi": "क्लिनिक के जवाब के बाद ही अपॉइंटमेंट की पुष्टि होती है। प्रारंभिक संदेश में निजी चिकित्सा जानकारी साझा न करें। आपात स्थिति में तत्काल चिकित्सा सहायता लें।",
+    "mr": "क्लिनिकच्या प्रतिसादानंतरच भेट निश्चित होते. पहिल्या संदेशात खासगी वैद्यकीय माहिती देऊ नका. वैद्यकीय आपत्कालीन परिस्थितीत तातडीची वैद्यकीय मदत घ्या."
+  },
+  "Connect with us": {
+    "hi": "हमसे जुड़ें",
+    "mr": "आमच्याशी जोडा"
+  },
+  "Healthy Life... Happy Life...": {
+    "hi": "स्वस्थ जीवन... खुशहाल जीवन...",
+    "mr": "निरोगी जीवन... आनंदी जीवन..."
+  },
+  "Quick links": {
+    "hi": "त्वरित लिंक",
+    "mr": "जलद दुवे"
+  },
+  "Visit us": {
+    "hi": "हमसे मिलें",
+    "mr": "आम्हाला भेट द्या"
+  },
+  "Privacy Policy": {
+    "hi": "गोपनीयता नीति",
+    "mr": "गोपनीयता धोरण"
+  },
+  ". All rights reserved.": {
+    "hi": ". सर्वाधिकार सुरक्षित।",
+    "mr": ". सर्व हक्क राखीव."
+  },
+  "In a medical emergency, seek urgent medical care. Information on this website is for general guidance and is not a substitute for professional medical advice or diagnosis. Homeopathy has not been shown to effectively treat specific health conditions and should not replace evidence-based medical care.": {
+    "hi": "चिकित्सा आपातकाल में तत्काल चिकित्सा सहायता लें। वेबसाइट की जानकारी सामान्य मार्गदर्शन के लिए है, पेशेवर चिकित्सा सलाह या निदान का विकल्प नहीं है। होम्योपैथी विशिष्ट स्वास्थ्य स्थितियों के लिए प्रभावी सिद्ध नहीं हुई है और प्रमाण-आधारित चिकित्सा का विकल्प नहीं होनी चाहिए।",
+    "mr": "वैद्यकीय आपत्कालीन परिस्थितीत तातडीची वैद्यकीय मदत घ्या. वेबसाइटवरील माहिती सामान्य मार्गदर्शनासाठी आहे; ती व्यावसायिक वैद्यकीय सल्ला किंवा निदानाचा पर्याय नाही. विशिष्ट आरोग्य स्थितींवर होमिओपॅथी प्रभावी असल्याचे सिद्ध झालेले नाही आणि ती पुराव्याधारित वैद्यकीय काळजीची जागा घेऊ नये."
+  },
+  "PATIENT REVIEWS": {
+    "hi": "मरीजों की समीक्षाएँ",
+    "mr": "रुग्णांचे अभिप्राय"
+  },
+  "Patient reviews & experiences": {
+    "hi": "मरीजों की समीक्षाएँ और अनुभव",
+    "mr": "रुग्णांचे अभिप्राय व अनुभव"
+  },
+  "Share feedback ↗": {
+    "hi": "प्रतिक्रिया दें ↗",
+    "mr": "अभिप्राय द्या ↗"
+  },
+  "View original ↗": {
+    "hi": "मूल समीक्षा देखें ↗",
+    "mr": "मूळ अभिप्राय पहा ↗"
+  },
+  "Fictional sample": {
+    "hi": "काल्पनिक उदाहरण",
+    "mr": "काल्पनिक नमुना"
+  },
+  "Sample reviews · Development only": {
+    "hi": "उदाहरण समीक्षाएँ · केवल विकास हेतु",
+    "mr": "नमुना अभिप्राय · केवळ विकासासाठी"
+  },
+  "Individual feedback reflects personal experiences, not evidence of treatment effectiveness.": {
+    "hi": "व्यक्तिगत प्रतिक्रियाएँ निजी अनुभव हैं, उपचार की प्रभावशीलता का प्रमाण नहीं।",
+    "mr": "वैयक्तिक अभिप्राय हा व्यक्तिगत अनुभव आहे, उपचाराच्या परिणामकारकतेचा पुरावा नाही."
+  },
+  "Loading patient feedback…": {
+    "hi": "मरीजों की प्रतिक्रिया लोड हो रही है…",
+    "mr": "रुग्णांचे अभिप्राय लोड होत आहेत…"
+  },
+  "No public reviews returned yet.": {
+    "hi": "अभी कोई सार्वजनिक समीक्षा नहीं मिली।",
+    "mr": "अद्याप सार्वजनिक अभिप्राय मिळाले नाहीत."
+  },
+  "Patient feedback is temporarily unavailable.": {
+    "hi": "मरीजों की प्रतिक्रिया अस्थायी रूप से उपलब्ध नहीं है।",
+    "mr": "रुग्णांचे अभिप्राय तात्पुरते उपलब्ध नाहीत."
+  },
+  "View reviews on Google Maps ↗": {
+    "hi": "Google Maps पर समीक्षाएँ देखें ↗",
+    "mr": "Google Maps वर अभिप्राय पहा ↗"
+  },
+  "Review policy": {
+    "hi": "समीक्षा नीति",
+    "mr": "अभिप्राय धोरण"
+  },
+  "· Sorted by relevance ·": {
+    "hi": "· प्रासंगिकता के अनुसार ·",
+    "mr": "· सुसंगततेनुसार ·"
+  },
+  "Skip to content": {
+    "hi": "मुख्य सामग्री पर जाएँ",
+    "mr": "मुख्य मजकुराकडे जा"
+  },
+  "Page not found": {
+    "hi": "पेज नहीं मिला",
+    "mr": "पृष्ठ सापडले नाही"
+  },
+  "The requested page could not be found.": {
+    "hi": "अनुरोधित पेज नहीं मिला।",
+    "mr": "विनंती केलेले पृष्ठ सापडले नाही."
+  },
+  "Back to Home": {
+    "hi": "होम पर वापस",
+    "mr": "मुख्यपृष्ठावर परत"
+  },
+  "Website privacy": {
+    "hi": "वेबसाइट गोपनीयता",
+    "mr": "वेबसाइट गोपनीयता"
+  },
+  "How this website handles appointment enquiries.": {
+    "hi": "यह वेबसाइट अपॉइंटमेंट पूछताछ को कैसे संभालती है।",
+    "mr": "ही वेबसाइट भेटीच्या चौकशी कशा हाताळते."
+  },
+  "Your information": {
+    "hi": "आपकी जानकारी",
+    "mr": "आपली माहिती"
+  },
+  "This React website does not have its own patient database or appointment submission server. Appointment preferences are used in your browser to prepare a WhatsApp message. Nothing is sent to the clinic until you choose to send the message in WhatsApp.": {
+    "hi": "इस React वेबसाइट में अपना मरीज डेटाबेस या अपॉइंटमेंट सर्वर नहीं है। आपके ब्राउज़र में WhatsApp संदेश तैयार करने के लिए अपॉइंटमेंट प्राथमिकताएँ इस्तेमाल होती हैं। जब तक आप WhatsApp में संदेश भेजना नहीं चुनते, क्लिनिक को कुछ नहीं भेजा जाता।",
+    "mr": "या React वेबसाइटचा स्वतःचा रुग्ण डेटाबेस किंवा भेट नोंदवण्याचा सर्व्हर नाही. आपल्या ब्राउझरमध्ये WhatsApp संदेश तयार करण्यासाठी भेटीच्या पसंती वापरल्या जातात. आपण WhatsApp मध्ये संदेश पाठवण्याचे निवडेपर्यंत क्लिनिकला काहीही पाठवले जात नाही."
+  },
+  "WhatsApp, Google Maps and email links open external services governed by their own privacy policies. The home page embeds a Google map that may load as you scroll. On the Contact page, the interactive map loads Google content when you choose to load it. Avoid sending sensitive health information through a general enquiry. Contact the clinic to ask how it handles patient records and personal information.": {
+    "hi": "WhatsApp, Google Maps और ईमेल लिंक बाहरी सेवाएँ खोलते हैं जिनकी अपनी गोपनीयता नीतियाँ हैं। होम पेज का Google नक्शा स्क्रॉल करने पर लोड हो सकता है। संपर्क पेज पर इंटरैक्टिव नक्शा Google सामग्री लोड करता है। सामान्य पूछताछ में संवेदनशील स्वास्थ्य जानकारी न भेजें। मरीज रिकॉर्ड और व्यक्तिगत जानकारी के प्रबंधन के लिए क्लिनिक से पूछें।",
+    "mr": "WhatsApp, Google Maps व ईमेल दुवे त्यांच्या स्वतःच्या गोपनीयता धोरणांनुसार चालणाऱ्या बाह्य सेवा उघडतात. मुख्यपृष्ठाचा Google नकाशा स्क्रोल करताना लोड होऊ शकतो. संपर्क पृष्ठाचा परस्परसंवादी नकाशा Google सामग्री लोड करतो. सामान्य चौकशीत संवेदनशील आरोग्य माहिती पाठवू नका. रुग्ण नोंदी व वैयक्तिक माहिती कशी हाताळली जाते यासाठी क्लिनिकशी संपर्क साधा."
+  },
+  "Public review content is retrieved on demand from Google Maps through a read-only website endpoint. The endpoint does not collect appointment information. Reviewer profile links and images may open or load Google services. See the": {
+    "hi": "सार्वजनिक समीक्षाएँ जरूरत पर Google Maps से केवल-पढ़ने वाले वेबसाइट एंडपॉइंट द्वारा प्राप्त होती हैं। यह अपॉइंटमेंट जानकारी एकत्र नहीं करता। समीक्षक के प्रोफाइल लिंक और चित्र Google सेवाएँ खोल या लोड कर सकते हैं। देखें",
+    "mr": "सार्वजनिक अभिप्राय गरजेनुसार Google Maps वरून केवळ वाचनासाठी असलेल्या वेबसाइट एंडपॉइंटद्वारे मिळवला जातो. तो भेटीची माहिती गोळा करत नाही. अभिप्राय देणाऱ्यांचे प्रोफाइल दुवे व चित्रे Google सेवा उघडू किंवा लोड करू शकतात. पहा"
+  },
+  "Google privacy policy": {
+    "hi": "Google गोपनीयता नीति",
+    "mr": "Google गोपनीयता धोरण"
+  },
+  "and": {
+    "hi": "और",
+    "mr": "आणि"
+  },
+  "terms of service": {
+    "hi": "सेवा की शर्तें",
+    "mr": "सेवेच्या अटी"
+  },
+  "for how Google handles this content. This website notice should be reviewed by the clinic owner before publication.": {
+    "hi": "Google इस सामग्री को कैसे संभालता है। प्रकाशन से पहले क्लिनिक मालिक को वेबसाइट की यह सूचना जांचनी चाहिए।",
+    "mr": "Google ही सामग्री कशी हाताळते यासाठी. प्रकाशनापूर्वी क्लिनिक मालकाने ही वेबसाइट सूचना तपासावी."
+  },
+  "Disable map interaction": {
+    "hi": "नक्शे का इंटरैक्शन बंद करें",
+    "mr": "नकाशाचा संवाद बंद करा"
+  },
+  "Interact with map": {
+    "hi": "नक्शे का उपयोग करें",
+    "mr": "नकाशा वापरा"
+  },
+  "Open in Google Maps for directions": {
+    "hi": "रास्ते के लिए Google Maps खोलें",
+    "mr": "मार्गासाठी Google Maps उघडा"
+  },
+  "Hide interactive map": {
+    "hi": "इंटरैक्टिव नक्शा छिपाएँ",
+    "mr": "परस्परसंवादी नकाशा लपवा"
+  },
+  "Show interactive map": {
+    "hi": "इंटरैक्टिव नक्शा दिखाएँ",
+    "mr": "परस्परसंवादी नकाशा दाखवा"
+  },
+  "Clinic location": {
+    "hi": "क्लिनिक का स्थान",
+    "mr": "क्लिनिकचे स्थान"
+  },
+  "11 AM–2 PM": {
+    "hi": "सुबह 11–दोपहर 2",
+    "mr": "सकाळी ११–दुपारी २"
+  },
+  "6 PM–9 PM": {
+    "hi": "शाम 6–रात 9",
+    "mr": "संध्याकाळी ६–रात्री ९"
+  },
+  "Amravati, Maharashtra": {
+    "hi": "अमरावती, महाराष्ट्र",
+    "mr": "अमरावती, महाराष्ट्र"
+  },
+  "Shree Homeo Clinic, Kathora Rd, near Shree Gajannan Temple, Siddhivinayak Nagar, Amravati, Maharashtra 444604": {
+    "hi": "श्री होमियो क्लिनिक, कठोरा रोड, श्री गजानन मंदिर के पास, सिद्धिविनायक नगर, अमरावती, महाराष्ट्र 444604",
+    "mr": "श्री होमिओ क्लिनिक, कठोरा रोड, श्री गजानन मंदिराजवळ, सिद्धिविनायक नगर, अमरावती, महाराष्ट्र 444604"
+  },
+  "Hello Shree Homeo Care & Counselling Centre, I would like to book an appointment with Dr. Rani Chaudhary. Please share the available consultation dates and timings. Thank you.": {
+    "hi": "नमस्ते श्री होमियो केयर एवं काउंसलिंग सेंटर, मैं डॉ. रानी चौधरी के साथ अपॉइंटमेंट लेना चाहता/चाहती हूँ। कृपया उपलब्ध तारीखें और समय बताएँ। धन्यवाद।",
+    "mr": "नमस्कार श्री होमिओ केअर व समुपदेशन केंद्र, मला डॉ. राणी चौधरी यांची भेट ठरवायची आहे. कृपया उपलब्ध तारखा आणि वेळा कळवा. धन्यवाद."
+  },
+  "AMRAVATI": {
+    "hi": "अमरावती",
+    "mr": "अमरावती"
+  },
+  "AMRAVATI, MAHARASHTRA": {
+    "hi": "अमरावती, महाराष्ट्र",
+    "mr": "अमरावती, महाराष्ट्र"
+  },
+  "Appointments and enquiries": {
+    "hi": "अपॉइंटमेंट और पूछताछ",
+    "mr": "भेटी व चौकशी"
+  },
+  "CLINIC LOCATION": {
+    "hi": "क्लिनिक का स्थान",
+    "mr": "दवाखान्याचे ठिकाण"
+  },
+  "Call the clinic": {
+    "hi": "क्लिनिक को कॉल करें",
+    "mr": "दवाखान्याला फोन करा"
+  },
+  "Confirm the clinic location before travelling.": {
+    "hi": "यात्रा से पहले क्लिनिक का स्थान सुनिश्चित करें।",
+    "mr": "प्रवासापूर्वी दवाखान्याचे ठिकाण निश्चित करा."
+  },
+  "Consultation enquiries and appointment requests": {
+    "hi": "परामर्श संबंधी पूछताछ और अपॉइंटमेंट अनुरोध",
+    "mr": "सल्लामसलतीची चौकशी व भेटीची विनंती"
+  },
+  "Contact our clinic to request a consultation or plan your visit.": {
+    "hi": "परामर्श या अपनी यात्रा की योजना के लिए हमारे क्लिनिक से संपर्क करें।",
+    "mr": "सल्लामसलत किंवा भेटीचे नियोजन करण्यासाठी आमच्या दवाखान्याशी संपर्क साधा."
+  },
+  "Find Shree Homeo Care & Counselling Centre in Amravati. Call ahead or message us to confirm your consultation.": {
+    "hi": "अमरावती में श्री होमियो केयर एवं काउंसलिंग सेंटर आएँ। परामर्श की पुष्टि के लिए पहले कॉल या संदेश करें।",
+    "mr": "अमरावतीतील श्री होमिओ केअर व समुपदेशन केंद्राला भेट द्या. सल्लामसलत निश्चित करण्यासाठी आधी फोन किंवा संदेश करा."
+  },
+  "Find us on Kathora Road": {
+    "hi": "कठोरा रोड पर हमारा क्लिनिक",
+    "mr": "कठोरा रोडवरील आमचा दवाखाना"
+  },
+  "Google Maps": {
+    "hi": "गूगल मैप्स",
+    "mr": "गूगल मॅप्स"
+  },
+  "Google Reviews": {
+    "hi": "गूगल समीक्षाएँ",
+    "mr": "गूगल अभिप्राय"
+  },
+  "Interactive map · Google Maps": {
+    "hi": "इंटरैक्टिव नक्शा · गूगल मैप्स",
+    "mr": "परस्परसंवादी नकाशा · गूगल मॅप्स"
+  },
+  "Kathora Road · Amravati": {
+    "hi": "कठोरा रोड · अमरावती",
+    "mr": "कठोरा रोड · अमरावती"
+  },
+  "Listing snapshot ·": {
+    "hi": "लिस्टिंग की झलक ·",
+    "mr": "नोंदणीचा संक्षिप्त आढावा ·"
+  },
+  "Location illustration · not a street map": {
+    "hi": "स्थान का चित्र · सड़क का नक्शा नहीं",
+    "mr": "ठिकाणाचे चित्र · रस्त्याचा नकाशा नाही"
+  },
+  "Message us": {
+    "hi": "हमें संदेश भेजें",
+    "mr": "आम्हाला संदेश पाठवा"
+  },
+  "Near Shree Gajannan Temple": {
+    "hi": "श्री गजानन मंदिर के पास",
+    "mr": "श्री गजानन मंदिराजवळ"
+  },
+  "Near Shree Gajannan Temple.": {
+    "hi": "श्री गजानन मंदिर के पास।",
+    "mr": "श्री गजानन मंदिराजवळ."
+  },
+  "Nearby landmarks": {
+    "hi": "आसपास के प्रमुख स्थान",
+    "mr": "जवळील महत्त्वाची ठिकाणे"
+  },
+  "No patient videos have been published yet.": {
+    "hi": "अभी कोई रोगी वीडियो प्रकाशित नहीं हुआ है।",
+    "mr": "अद्याप रुग्णांचे व्हिडिओ प्रकाशित झालेले नाहीत."
+  },
+  "Open in Maps ↗": {
+    "hi": "मैप्स में खोलें ↗",
+    "mr": "मॅप्समध्ये उघडा ↗"
+  },
+  "Opening hours": {
+    "hi": "खुलने का समय",
+    "mr": "दवाखान्याची वेळ"
+  },
+  "PATIENT EXPERIENCES": {
+    "hi": "रोगियों के अनुभव",
+    "mr": "रुग्णांचे अनुभव"
+  },
+  "PLAN YOUR JOURNEY": {
+    "hi": "अपनी यात्रा की योजना बनाएँ",
+    "mr": "प्रवासाचे नियोजन करा"
+  },
+  "PLAN YOUR VISIT": {
+    "hi": "अपनी भेट की योजना बनाएँ",
+    "mr": "भेटीचे नियोजन करा"
+  },
+  "Patient experiences →": {
+    "hi": "रोगियों के अनुभव →",
+    "mr": "रुग्णांचे अनुभव →"
+  },
+  "Patient video experiences": {
+    "hi": "रोगियों के वीडियो अनुभव",
+    "mr": "रुग्णांचे व्हिडिओ अनुभव"
+  },
+  "Please confirm consultation hours before visiting.": {
+    "hi": "आने से पहले परामर्श का समय सुनिश्चित करें।",
+    "mr": "भेटीपूर्वी सल्लामसलतीची वेळ निश्चित करा."
+  },
+  "Please confirm consultation hours with the clinic before visiting. Use the directions link or enable map interaction to explore the location.": {
+    "hi": "आने से पहले क्लिनिक से परामर्श का समय सुनिश्चित करें। स्थान देखने के लिए दिशा लिंक या इंटरैक्टिव नक्शे का उपयोग करें।",
+    "mr": "भेटीपूर्वी दवाखान्याशी सल्लामसलतीची वेळ निश्चित करा. ठिकाण पाहण्यासाठी दिशादर्शक लिंक किंवा परस्परसंवादी नकाशा वापरा."
+  },
+  "Reach us": {
+    "hi": "हम तक पहुँचें",
+    "mr": "आमच्यापर्यंत पोहोचा"
+  },
+  "Read on Google ↗": {
+    "hi": "गूगल पर पढ़ें ↗",
+    "mr": "गूगलवर वाचा ↗"
+  },
+  "Send us a WhatsApp message to enquire about available consultation times.": {
+    "hi": "उपलब्ध परामर्श समय जानने के लिए हमें व्हाट्सऐप पर संदेश भेजें।",
+    "mr": "उपलब्ध सल्लामसलतीच्या वेळांची चौकशी करण्यासाठी आम्हाला व्हॉट्सॲपवर संदेश पाठवा."
+  },
+  "Video testimonials and feedback shared with permission.": {
+    "hi": "अनुमति से साझा किए गए वीडियो अनुभव और प्रतिक्रिया।",
+    "mr": "परवानगीने शेअर केलेले व्हिडिओ अनुभव व अभिप्राय."
+  },
+  "View reviews and patient experiences →": {
+    "hi": "समीक्षाएँ और रोगियों के अनुभव देखें →",
+    "mr": "अभिप्राय व रुग्णांचे अनुभव पाहा →"
+  },
+  "Visit Shree Homeo Care & Counselling Centre": {
+    "hi": "श्री होमियो केयर एवं काउंसलिंग सेंटर आएँ",
+    "mr": "श्री होमिओ केअर व समुपदेशन केंद्राला भेट द्या"
+  },
+  "Visit the clinic": {
+    "hi": "क्लिनिक आएँ",
+    "mr": "दवाखान्याला भेट द्या"
+  },
+  "WE ARE HERE TO LISTEN": {
+    "hi": "हम आपकी बात सुनने के लिए यहाँ हैं",
+    "mr": "आम्ही तुमचे ऐकण्यासाठी येथे आहोत"
+  },
+  "Weekly clinic consultation hours": {
+    "hi": "क्लिनिक के साप्ताहिक परामर्श समय",
+    "mr": "दवाखान्याच्या साप्ताहिक सल्लामसलतीच्या वेळा"
+  },
+  "What patients share": {
+    "hi": "रोगियों की प्रतिक्रियाएँ",
+    "mr": "रुग्णांचे अभिप्राय"
+  },
+  "WhatsApp": {
+    "hi": "व्हाट्सऐप",
+    "mr": "व्हॉट्सॲप"
+  },
+  "Write a review ↗": {
+    "hi": "समीक्षा लिखें ↗",
+    "mr": "अभिप्राय लिहा ↗"
+  },
+  "Year of completion:": {
+    "hi": "पूर्णता का वर्ष:",
+    "mr": "पूर्ण केल्याचे वर्ष:"
+  },
+  "FEATURED CARE AREAS": {
+    "hi": "प्रमुख परामर्श क्षेत्र",
+    "mr": "प्रमुख सल्ला क्षेत्रे"
+  },
+  "Support for you and your family": {
+    "hi": "आपके और आपके परिवार के लिए सहयोग",
+    "mr": "तुमच्यासाठी आणि तुमच्या कुटुंबासाठी आधार"
+  },
+  "Explore some of the health concerns you can discuss during a consultation.": {
+    "hi": "परामर्श के दौरान आप जिन स्वास्थ्य संबंधी चिंताओं पर चर्चा कर सकते हैं, उनमें से कुछ जानें।",
+    "mr": "सल्लामसलतीदरम्यान चर्चा करता येणाऱ्या काही आरोग्यविषयक समस्यांची माहिती घ्या."
+  },
+  "Explore care area": {
+    "hi": "परामर्श क्षेत्र देखें",
+    "mr": "सल्ला क्षेत्र पहा"
+  },
+  "YOUR HEALTH, OUR CARE": {
+    "hi": "आपका स्वास्थ्य, हमारी देखभाल",
+    "mr": "आपले आरोग्य, आमची काळजी"
+  },
+  "Healthy Life… Happy Life…": {
+    "hi": "स्वस्थ जीवन… खुशहाल जीवन…",
+    "mr": "निरोगी जीवन… आनंदी जीवन…"
+  },
+  "We welcome individuals and families who wish to discuss their health concerns, ask questions and understand their next steps.": {
+    "hi": "हम उन व्यक्तियों और परिवारों का स्वागत करते हैं जो अपनी स्वास्थ्य संबंधी चिंताओं पर चर्चा करना, प्रश्न पूछना और आगे के कदम समझना चाहते हैं।",
+    "mr": "आरोग्यविषयक समस्या मांडण्यासाठी, प्रश्न विचारण्यासाठी आणि पुढील पावले समजून घेण्यासाठी आम्ही व्यक्ती व कुटुंबांचे स्वागत करतो."
+  },
+  "Our focus is on listening carefully, offering individual guidance and supporting informed decisions about care.": {
+    "hi": "हम ध्यान से सुनने, व्यक्तिगत मार्गदर्शन देने और देखभाल के बारे में सूचित निर्णयों में सहयोग करने पर ध्यान देते हैं।",
+    "mr": "लक्षपूर्वक ऐकणे, वैयक्तिक मार्गदर्शन देणे आणि आरोग्यसेवेबाबत माहितीपूर्ण निर्णय घेण्यास मदत करणे यावर आमचा भर आहे."
+  },
+  "OUR PURPOSE": {
+    "hi": "हमारा उद्देश्य",
+    "mr": "आमचा उद्देश"
+  },
+  "Mission, vision & values": {
+    "hi": "मिशन, दृष्टि और मूल्य",
+    "mr": "ध्येय, दृष्टी आणि मूल्ये"
+  },
+  "Our vision": {
+    "hi": "हमारी दृष्टि",
+    "mr": "आमची दृष्टी"
+  },
+  "A welcoming clinic where people feel heard, respected and informed about their care options.": {
+    "hi": "एक स्वागतपूर्ण क्लिनिक जहाँ लोग महसूस करें कि उनकी बात सुनी जाती है, उनका सम्मान होता है और उन्हें देखभाल के विकल्पों की जानकारी मिलती है।",
+    "mr": "असे स्वागतशील दवाखान्याचे वातावरण जिथे प्रत्येकाचे म्हणणे ऐकले जाते, आदर राखला जातो आणि आरोग्यसेवेच्या पर्यायांची माहिती दिली जाते."
+  },
+  "Our values": {
+    "hi": "हमारे मूल्य",
+    "mr": "आमची मूल्ये"
+  },
+  "Compassion, privacy, individual attention and appropriate guidance for every patient.": {
+    "hi": "हर मरीज के लिए करुणा, गोपनीयता, व्यक्तिगत ध्यान और उचित मार्गदर्शन।",
+    "mr": "प्रत्येक रुग्णासाठी सहानुभूती, गोपनीयता, वैयक्तिक लक्ष आणि योग्य मार्गदर्शन."
+  },
+  "PATIENT-CENTRED CARE": {
+    "hi": "मरीज-केंद्रित देखभाल",
+    "mr": "रुग्णकेंद्रित काळजी"
+  },
+  "A conversation, not just a checklist": {
+    "hi": "सिर्फ सूची नहीं, एक संवाद",
+    "mr": "केवळ यादी नव्हे, तर संवाद"
+  },
+  "During your visit, share your concerns, relevant reports and any medicines you take. Ask questions about your options and when further medical assessment may be needed.": {
+    "hi": "भेंट के दौरान अपनी चिंताएँ, संबंधित रिपोर्ट और चल रही दवाओं की जानकारी साझा करें। विकल्पों और आगे की चिकित्सकीय जाँच की आवश्यकता के बारे में प्रश्न पूछें।",
+    "mr": "भेटीदरम्यान आपल्या समस्या, संबंधित अहवाल आणि चालू औषधांची माहिती सांगा. उपलब्ध पर्याय आणि पुढील वैद्यकीय तपासणीची गरज याबद्दल प्रश्न विचारा."
+  },
+  "Before your consultation": {
+    "hi": "अपनी परामर्श से पहले",
+    "mr": "तुमच्या सल्लामसलतीपूर्वी"
+  },
+  "Bring relevant reports and a list of your current medicines. Note your main concerns and questions so you can discuss them during the visit.": {
+    "hi": "अपनी ज़रूरी रिपोर्टें और वर्तमान दवाइयों की सूची साथ लाएँ। अपनी मुख्य चिंताएँ और प्रश्न नोट कर लें ताकि आप मुलाकात के दौरान उन पर चर्चा कर सकें।",
+    "mr": "आपल्या आवश्यक अहवालांसह सध्या घेत असलेल्या औषधांची यादी सोबत आणा. आपल्या मुख्य तक्रारी व प्रश्न आधी नोंदवा, जेणेकरून भेटीदरम्यान त्यावर चर्चा करता येईल."
+  },
+  "Consultation areas for every stage of life": {
+    "hi": "जीवन के हर चरण के लिए परामर्श क्षेत्र",
+    "mr": "आयुष्याच्या प्रत्येक टप्प्यासाठी सल्ला क्षेत्रे"
+  },
+  "Explore all eleven consultation areas below. Each section includes examples of concerns you may wish to discuss and a link to more information.": {
+    "hi": "नीचे सभी ग्यारह परामर्श क्षेत्र देखें। हर खंड में चर्चा योग्य चिंताओं के उदाहरण और अधिक जानकारी का लिंक है।",
+    "mr": "खाली सर्व अकरा सल्ला क्षेत्रे पहा. प्रत्येक विभागात चर्चेसाठी समस्यांची उदाहरणे आणि अधिक माहितीसाठी दुवा दिला आहे."
+  },
+  "What to share during your visit": {
+    "hi": "भेंट के दौरान क्या जानकारी दें",
+    "mr": "भेटीदरम्यान कोणती माहिती द्यावी"
+  },
+  "When symptoms occur, how long they have lasted, and any food-related patterns.": {
+    "hi": "लक्षण कब होते हैं, कितने समय से हैं और भोजन से जुड़ा कोई पैटर्न।",
+    "mr": "लक्षणे कधी होतात, किती काळापासून आहेत आणि अन्नाशी संबंधित काही बदल."
+  },
+  "Describe discomfort, changes in bowel habits and any bleeding so appropriate evaluation can be discussed.": {
+    "hi": "असुविधा, मल त्याग की आदतों में बदलाव और रक्तस्राव के बारे में बताएं ताकि उचित जाँच पर चर्चा हो सके।",
+    "mr": "त्रास, शौचाच्या सवयीतील बदल आणि रक्तस्राव याबद्दल सांगा, जेणेकरून योग्य तपासणीवर चर्चा करता येईल."
+  },
+  "Share possible triggers, previous reactions and any allergy medicines you use.": {
+    "hi": "संभावित कारण, पिछली प्रतिक्रियाएँ और एलर्जी की चल रही दवाएँ बताएं।",
+    "mr": "संभाव्य कारणे, पूर्वीच्या प्रतिक्रिया आणि ॲलर्जीसाठी घेत असलेली औषधे सांगा."
+  },
+  "Describe changes in your skin or scalp and products or medicines you have used.": {
+    "hi": "त्वचा या सिर की त्वचा में बदलाव और उपयोग किए गए उत्पादों या दवाओं के बारे में बताएं।",
+    "mr": "त्वचा किंवा टाळूतील बदल आणि वापरलेली उत्पादने किंवा औषधे याबद्दल सांगा."
+  },
+  "Share the duration of symptoms, possible triggers and any current respiratory medicines.": {
+    "hi": "लक्षणों की अवधि, संभावित कारण और श्वसन संबंधी चल रही दवाएँ बताएं।",
+    "mr": "लक्षणांचा कालावधी, संभाव्य कारणे आणि श्वसनासाठी चालू औषधे सांगा."
+  },
+  "Bring relevant menstrual history, previous reports and questions about reproductive health.": {
+    "hi": "मासिक धर्म का संबंधित इतिहास, पिछली रिपोर्ट और प्रजनन स्वास्थ्य के प्रश्न साथ लाएँ।",
+    "mr": "मासिक पाळीचा संबंधित इतिहास, पूर्वीचे अहवाल आणि प्रजनन आरोग्याविषयी प्रश्न आणा."
+  },
+  "Parents or caregivers can share the child’s symptoms, medical history and current medicines.": {
+    "hi": "माता-पिता या देखभालकर्ता बच्चे के लक्षण, चिकित्सकीय इतिहास और वर्तमान दवाओं की जानकारी दे सकते हैं।",
+    "mr": "पालक किंवा काळजीवाहक मुलाची लक्षणे, वैद्यकीय इतिहास आणि चालू औषधांची माहिती देऊ शकतात."
+  },
+  "Describe where discomfort occurs, how movement affects it and any previous investigations.": {
+    "hi": "बताएं कि दर्द कहाँ होता है, गतिविधि से क्या असर पड़ता है और पहले कौन सी जाँच हुई है।",
+    "mr": "त्रास कुठे होतो, हालचालींमुळे काय फरक पडतो आणि पूर्वी कोणत्या तपासण्या झाल्या ते सांगा."
+  },
+  "Bring previous test reports if available and describe urinary symptoms or changes.": {
+    "hi": "यदि उपलब्ध हों तो पिछली जाँच रिपोर्ट लाएँ और मूत्र संबंधी लक्षणों या बदलावों का वर्णन करें।",
+    "mr": "उपलब्ध असल्यास पूर्वीचे तपासणी अहवाल आणा आणि लघवीसंबंधी लक्षणे किंवा बदल सांगा."
+  },
+  "Bring thyroid test reports and details of your current prescribed treatment.": {
+    "hi": "थायरॉइड की जाँच रिपोर्ट और वर्तमान निर्धारित उपचार की जानकारी साथ लाएँ।",
+    "mr": "थायरॉईड तपासणीचे अहवाल आणि डॉक्टरांनी दिलेल्या चालू उपचारांची माहिती आणा."
+  },
+  "Share the concerns you feel comfortable discussing, including changes in mood, sleep or daily life.": {
+    "hi": "जिन चिंताओं पर बात करने में आप सहज हों, उन्हें साझा करें, जैसे मनोदशा, नींद या दैनिक जीवन में बदलाव।",
+    "mr": "मनःस्थिती, झोप किंवा दैनंदिन जीवनातील बदलांसह ज्या समस्यांवर बोलणे तुम्हाला सोयीचे वाटते त्या सांगा."
+  },
+  "View all eleven care areas": {
+    "hi": "सभी ग्यारह परामर्श क्षेत्र देखें",
+    "mr": "सर्व अकरा सल्ला क्षेत्रे पहा"
+  },
+  "Follow-up guidance": {
+    "hi": "फॉलो-अप मार्गदर्शन",
+    "mr": "पुढील भेटीचे मार्गदर्शन"
+  },
+  "Patient listening": {
+    "hi": "मरीज़ की बात ध्यान से सुनना",
+    "mr": "रुग्णाचे म्हणणे लक्षपूर्वक ऐकणे"
+  },
+  "Compassionate guidance": {
+    "hi": "सहानुभूतिपूर्ण मार्गदर्शन",
+    "mr": "सहृदय मार्गदर्शन"
+  },
+  "18+ years of professional experience": {
+    "hi": "18+ वर्षों का पेशेवर अनुभव",
+    "mr": "18+ वर्षांचा व्यावसायिक अनुभव"
+  },
+  "Call now": {
+    "hi": "अभी कॉल करें",
+    "mr": "आता कॉल करा"
+  },
+  "Supportive counselling": {
+    "hi": "सहायक परामर्श",
+    "mr": "सहाय्यक समुपदेशन"
+  },
+  "Amravati": {
+    "hi": "अमरावती",
+    "mr": "अमरावती"
+  },
+  "& Counselling Centre": {
+    "hi": "एवं काउंसलिंग सेंटर",
+    "mr": "व समुपदेशन केंद्र"
+  },
+  "A healthy life is built on everyday habits — staying active, eating balanced meals, getting enough rest and spending meaningful time with loved ones.": {
+    "hi": "स्वस्थ जीवन रोज़मर्रा की अच्छी आदतों से बनता है — सक्रिय रहना, संतुलित भोजन करना, पर्याप्त आराम करना और अपनों के साथ अच्छा समय बिताना।",
+    "mr": "निरोगी जीवन रोजच्या चांगल्या सवयींमधून घडते — सक्रिय राहणे, संतुलित आहार घेणे, पुरेशी विश्रांती घेणे आणि आपल्या प्रियजनांसोबत आनंदाने वेळ घालवणे."
+  },
+  "At Shree Homeo Care & Counselling Centre, we encourage health awareness, personal guidance and emotional well-being for individuals and families.": {
+    "hi": "श्री होमियो केयर एवं काउंसलिंग सेंटर में हम व्यक्तियों और परिवारों के लिए स्वास्थ्य जागरूकता, व्यक्तिगत मार्गदर्शन और भावनात्मक स्वास्थ्य को प्रोत्साहित करते हैं।",
+    "mr": "श्री होमिओ केअर व समुपदेशन केंद्रात आम्ही व्यक्ती आणि कुटुंबांसाठी आरोग्य जागरूकता, वैयक्तिक मार्गदर्शन आणि भावनिक स्वास्थ्याला प्रोत्साहन देतो."
+  },
+  "AI-generated illustrative image of a family enjoying a walk outdoors.": {
+    "hi": "बाहर टहलते हुए परिवार की एआई-निर्मित सांकेतिक छवि।",
+    "mr": "बाहेर फेरफटका मारणाऱ्या कुटुंबाचे एआय-निर्मित प्रातिनिधिक चित्र."
+  },
+  "Homeopathic globules in a patient's hand beside medicine bottles.": {
+    "hi": "दवा की बोतलों के पास हाथ में होम्योपैथिक गोलियाँ।",
+    "mr": "औषधांच्या बाटल्यांजवळ हातात होमिओपॅथिक गोळ्या."
+  },
+  "Homeopathic remedy bottles and a mortar with fresh leaves.": {
+    "hi": "ताज़ी पत्तियों के साथ होम्योपैथिक दवा की बोतलें और ओखली।",
+    "mr": "ताज्या पानांसह होमिओपॅथिक औषधांच्या बाटल्या आणि खलबत्ता."
+  },
+  "Consultation photos are AI-generated illustrations, not actual patients.": {
+    "hi": "परामर्श की तस्वीरें AI से बनाई गई उदाहरणात्मक छवियाँ हैं, वास्तविक मरीजों की नहीं।",
+    "mr": "सल्लामसलतीची छायाचित्रे AI द्वारे तयार केलेली उदाहरणात्मक चित्रे आहेत, प्रत्यक्ष रुग्णांची नाहीत."
+  },
+  "More care areas": {
+    "hi": "और स्वास्थ्य सेवाएँ",
+    "mr": "आणखी आरोग्य सेवा"
+  },
+  "Show less": {
+    "hi": "कम दिखाएँ",
+    "mr": "कमी दाखवा"
+  }
+}

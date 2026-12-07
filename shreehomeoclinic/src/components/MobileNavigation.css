@@ -1,0 +1,21 @@
+
+.mobile-bottom-nav,.mobile-floating-contact{display:none}
+@media(max-width:900px){
+  .linden-header .linden-menu-toggle,.linden-header .linden-nav,.linden-header .linden-nav.is-open{display:none}
+  .linden-header .linden-nav-wrap{justify-content:space-between}
+  html{scroll-padding-bottom:calc(var(--action-bar-height,64px) + 16px)}
+  body{padding-bottom:var(--action-bar-height,64px)}
+  .mobile-bottom-nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:fixed;z-index:70;bottom:0;left:0;right:0;gap:0;padding:4px max(4px,env(safe-area-inset-right,0px)) calc(5px + env(safe-area-inset-bottom,0px)) max(4px,env(safe-area-inset-left,0px));background:#fff;border-top:1px solid #d7e5dc;box-shadow:0 -4px 18px #163d3b12}
+  .mobile-bottom-nav .mobile-nav-tab{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-width:0;min-height:54px;padding:5px 1px;color:#56716e;font-size:11px;font-weight:500;line-height:1.15;text-align:center;text-decoration:none;border-radius:10px;white-space:nowrap}
+  .mobile-bottom-nav .mobile-nav-tab svg{flex-shrink:0}
+  .mobile-bottom-nav .mobile-nav-tab.is-active{background:#eaf7f4;color:#12443f;font-weight:650}
+  .mobile-bottom-nav .mobile-nav-tab:focus-visible,.mobile-floating-contact a:focus-visible{outline:2px solid #07544e;outline-offset:-3px}
+  .mobile-floating-contact{display:flex;flex-direction:column;align-items:center;gap:10px;position:fixed;right: max(12px,env(safe-area-inset-right,0px));bottom:calc(var(--action-bar-height,64px) + 14px);z-index:69;pointer-events:none}
+  .mobile-floating-contact a{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;color:#fff;box-shadow:0 3px 12px #163d3b33;border:2px solid #fff;pointer-events:auto;text-decoration:none}
+  .mobile-floating-contact .mobile-contact-call{background:#12443f}
+  .mobile-floating-contact .mobile-contact-whatsapp{background:#12804a}
+
+  .clinic-footer .clinic-footer-bottom{padding-bottom:0}
+  .clinic-footer .clinic-footer-legal{padding-right:60px;padding-bottom:12px}
+}
+@media(max-width:350px){.mobile-bottom-nav .mobile-nav-tab{font-size:10px}.mobile-floating-contact a{width:44px;height:44px}}

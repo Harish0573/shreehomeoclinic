@@ -1,0 +1,73 @@
+
+
+.about-page .doctor-full{background:#fff}
+.about-page .doctor-full .doctor-layout{grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:clamp(28px,4.5vw,62px);align-items:center}
+.about-page .about-doctor-photo{min-width:0;background:var(--surface);border:1px solid var(--line);border-radius:var(--about-radius);padding:12px}
+.about-page .doctor-full .doctor-portrait{width:100%;border:0;background:transparent;border-radius:13px;overflow:hidden}
+.about-page .doctor-full .doctor-photo-frame{aspect-ratio:1601/983;border-radius:12px;background:#e6f6f2}
+.about-page .doctor-full .doctor-photo-frame img{width:100%;height:100%;object-fit:contain}
+.about-page .doctor-full .doctor-caption{padding:16px 6px 12px;gap:12px}
+.about-page .doctor-caption strong{font-size:16px}
+.about-page .doctor-caption small{font-size:13px}
+.about-page .about-doctor-location{display:flex;align-items:center;gap:11px;border-top:1px solid var(--line);padding:14px 6px 4px;color:var(--primary-dark);font-size:13px;line-height:1.55}
+.about-page .about-doctor-location svg{flex-shrink:0}
+.about-page .about-doctor-location small{color:var(--muted);font-size:12px}
+.about-page .doctor-full .doctor-copy{max-width:none;min-width:0}
+.about-page .doctor-full .doctor-copy .display-heading{font-size:clamp(32px,3.9vw,49px);margin:10px 0 8px;line-height:1.12}
+.about-page .doctor-subtitle{font-size:17px;margin:0;font-weight:500}
+.about-page .about-experience{display:flex;align-items:center;gap:15px;background:var(--surface);border-left:3px solid var(--primary);border-radius:0 12px 12px 0;padding:12px 16px;margin:20px 0 18px}
+.about-page .about-experience>strong{font-family:var(--heading);font-size:37px;line-height:1;color:var(--primary-dark);font-weight:500;flex-shrink:0}
+.about-page .about-experience b, .about-page .about-experience small{display:block;line-height:1.5}
+.about-page .about-experience b{font-size:15px;color:var(--ink);font-weight:600}
+.about-page .about-experience small{font-size:13px;color:var(--muted)}
+.about-page .doctor-full .doctor-copy .body-copy{max-width:none;font-size:15px;line-height:1.75;margin:12px 0}
+.about-page .doctor-contact-line{margin:18px 0 0;align-items:center}
+.about-page .doctor-contact-line a{font-size:14px}
+.about-page .doctor-copy .actions{margin-top:18px;gap:10px;flex-wrap:wrap}
+.about-page .doctor-copy .actions .btn{font-size:14px;min-height:45px;padding:11px 18px}
+.about-page .about-credentials-heading{margin-top:clamp(32px,4vw,52px);border-top:1px solid var(--line);padding-top:30px}
+.about-page .about-credentials-heading .display-heading{font-size:clamp(27px,3vw,39px);margin:9px 0 0}
+.about-page .doctor-credentials{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:20px}
+.about-page .doctor-detail-card{padding:24px;background:var(--surface);border-radius:var(--about-radius)}
+.about-page .about-card-title{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.about-page .about-card-title h3{margin:0;font-size:22px;font-weight:500}
+.about-page .about-card-title .tile-icon{width:42px;height:42px;flex:0 0 42px}
+.about-page .doctor-education strong{font-size:15px}
+.about-page .doctor-education p{font-size:14px;line-height:1.65}
+.about-page .about-cert-title{margin-top:20px;padding-top:18px;border-top:1px solid var(--line)}
+.about-page .about-check-list{list-style:none;margin:0;padding:0;display:grid;gap:11px}
+.about-page .about-check-list li{display:flex;align-items:flex-start;gap:10px;margin:0;font-size:14px;line-height:1.55}
+.about-page .about-check-list svg{flex-shrink:0;color:var(--primary);margin-top:3px}
+@media(max-width:760px){.about-page .doctor-full .doctor-layout, .about-page .doctor-credentials{grid-template-columns:minmax(0,1fr);gap:16px}.about-page .about-doctor-photo{max-width:460px;width:100%;margin:0 auto;padding:9px}.about-page .doctor-full .doctor-copy .display-heading{font-size:clamp(32px,8vw,42px)}.about-page .doctor-copy .actions .btn{flex:1 1 auto;min-width:0}.about-page .doctor-detail-card{padding:18px}.about-page .about-credentials-heading{margin-top:27px;padding-top:23px}.about-page .about-experience{padding:12px;gap:12px}.about-page .about-experience>strong{font-size:33px}}
+
+.about-page.consultant-page .consultant-intro{padding:20px 0;text-align:left}
+.about-page.consultant-page .consultant-intro h1{font-size:clamp(24px,2.4vw,34px);line-height:1.25;margin:0;max-width:none;text-align:left;text-wrap:normal;font-weight:400}
+@media(max-width:760px){.about-page.consultant-page .consultant-intro{padding:15px 0}.about-page.consultant-page .consultant-intro h1{font-size:23px}}
+
+.about-page.consultant-page .consultant-intro{padding:16px 0;background:#ebf8f5}
+.about-page.consultant-page .consultant-intro h1{font-size:clamp(22px,2vw,30px);line-height:1.25}
+.about-page.consultant-page .doctor-full{padding-top:clamp(18px,2.3vw,30px)}
+.about-page.consultant-page .doctor-full .doctor-layout{align-items:start}
+.about-page.consultant-page .doctor-full .doctor-copy .display-heading{margin-top:6px}
+@media(max-width:760px){
+  .about-page.consultant-page .consultant-intro{padding:12px 0}
+  .about-page.consultant-page .consultant-intro h1{font-size:22px}
+  .about-page.consultant-page .doctor-full{padding-top:16px}
+  .about-page.consultant-page .doctor-full .doctor-layout{gap:18px}
+}
+
+#main .about-page.consultant-page :is(.about-doctor-photo, .doctor-portrait, .doctor-detail-card, .cta-band) {
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  padding: 0;
+}
+#main .about-page.consultant-page .about-experience {
+  background: transparent;
+  box-shadow: none;
+}
+#main .about-page.consultant-page .doctor-credentials {
+  gap: clamp(24px, 4vw, 48px);
+}
+#main .about-page.consultant-page .doctor-full .doctor-photo-frame { background: transparent; }
+#main .about-page.consultant-page .cta-band { gap: 18px; }

@@ -1,0 +1,34 @@
+.clinic-language{position:relative;flex:0 0 40px;align-self:center;min-width:0;z-index:8;order:4}
+.clinic-language-trigger{width:40px;height:40px;display:grid;place-items:center;background:transparent;border:0;border-radius:50%;color:var(--primary,#07544e);cursor:pointer;touch-action:manipulation;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.clinic-language-trigger:hover,.clinic-language-trigger[aria-expanded=true]{background:#eaf7f4}
+.clinic-language-trigger:focus-visible,.clinic-language-panel button:focus-visible{outline:2px solid #07544e;outline-offset:2px}
+.clinic-language-panel{position:absolute;right:0;top:calc(100% + 12px);width:min(255px,calc(100vw - 32px));max-height:calc(100dvh - 100px);overflow:auto;background:white;color:#163d3b;border:1px solid #d9e8e4;border-radius:12px;box-shadow:0 12px 30px #163d3b26;padding:8px;z-index:90;text-align:left}
+.clinic-language-heading{font-size:14px;font-weight:700;padding:9px 10px 12px;border-bottom:1px solid #e4efec}
+.clinic-language-panel button{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;border:0;background:white;color:inherit;text-align:left;font:inherit;font-size:15px;line-height:1.3;padding:10px;border-radius:6px;cursor:pointer}
+.clinic-language-panel button small{display:block;font-size:11px;color:#63817e;margin-top:3px}
+.clinic-language-panel button:hover,.clinic-language-panel button[data-selected=true]{background:#eaf7f4;color:#12443f}
+.clinic-language-panel p{font-size:11px;color:#63817e;padding:10px;margin:0;border-top:1px solid #e4efec}
+/* Center the navigation independently of the left logo and right controls. */
+.linden-header-actions{display:contents}
+.clinic-language-globe{display:block;flex-shrink:0}
+@media(min-width:901px){
+  .linden-header .linden-nav-wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.8fr) minmax(0,1fr);align-items:center;gap:12px}
+  .linden-header .linden-logo{grid-column:1;justify-self:start;margin:0}
+  .linden-header .linden-nav{grid-column:2;justify-self:stretch;justify-content:center;gap:clamp(12px,1.7vw,24px);margin:0;min-width:0;flex-wrap:wrap;row-gap:0}
+  .linden-header .linden-header-actions{display:flex;grid-column:3;justify-content:flex-end;justify-self:end;align-items:center;gap:12px;min-width:0}
+  .linden-header .linden-book{margin:0}
+  .linden-header .clinic-language{position:relative;inset:auto;transform:none;flex-shrink:0;margin:0;order:4}
+  .linden-header .booking-page-nav .clinic-language{margin:0}
+}
+/* On narrower desktops, center within the available space without overlap. */
+@media(min-width:901px) and (max-width:1100px){
+  .linden-header .linden-nav-wrap{display:flex;justify-content:space-between;gap:8px}
+  .linden-header .linden-nav{flex:1;gap:8px;row-gap:0}
+  .linden-header .linden-header-actions{flex:0 0 auto;gap:8px}
+  .linden-header .linden-book{padding-inline:10px}
+}
+@media(max-width:900px){.linden-header .linden-nav-wrap{gap:6px}.linden-header .linden-book{min-width:0;white-space:normal;text-align:center}.linden-header .clinic-language{margin-left:0}.linden-header .booking-page-nav .clinic-language{margin-left:auto}.clinic-language-panel{max-height:calc(100dvh - var(--nav-height,76px) - var(--action-bar-height,64px) - 20px)}html[lang=hi] .mobile-nav-tab span,html[lang=mr] .mobile-nav-tab span{white-space:normal;line-height:1.15}}
+@media(max-width:350px){.clinic-language{flex-basis:36px}.clinic-language-trigger{width:36px}.linden-header .linden-book{padding-inline:6px}}
+html[lang=hi] .linden-header,html[lang=mr] .linden-header,html[lang=hi] .clinic-language-panel,html[lang=mr] .clinic-language-panel{font-family:var(--body)}
+
+@media(max-width:900px){.linden-header .linden-nav-wrap{justify-content:flex-start}.linden-header .linden-book{margin-left:auto}.linden-header .clinic-language{flex-shrink:0}}

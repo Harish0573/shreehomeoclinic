@@ -1,0 +1,114 @@
+
+.about-page{--about-radius:20px;background:#fff}
+.about-page .section{padding:clamp(34px,5vw,64px) 0}
+.about-page .about-intro{padding:24px 0 35px;text-align:center;background:#ebf8f5;border-bottom:1px solid var(--line)}
+.about-page .about-intro .crumb{justify-content:flex-start;margin:0 0 15px;text-align:left}
+.about-page .about-intro h1{font-size:clamp(35px,4.3vw,57px);margin:10px 0 6px;line-height:1.12}
+.about-page .about-intro p{font-size:17px;color:var(--muted);margin:0}
+.about-page .about-section-heading .display-heading{font-size:clamp(27px,3vw,39px);margin:9px 0 0}
+.about-page .about-clinic-section{background:var(--surface)}
+.about-page .about-grid{gap:clamp(24px,4vw,50px)}
+.about-page .about-clinic-photo{display:block;width:100%;height:auto;aspect-ratio:1.55;object-fit:cover}
+.about-page .about-grid .display-heading{font-size:clamp(29px,3.4vw,43px);margin:10px 0 16px}
+.about-page .about-grid .body-copy{max-width:none}
+.about-page .about-grid .text-link{margin-top:15px;display:inline-flex;gap:8px;align-items:center}
+.about-page .about-section-heading{text-align:center;margin:0 auto 26px}
+
+.about-page .about-journey{background:var(--surface)}
+.about-page .steps{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.about-page .steps article{padding:20px}
+.about-page .steps h3{font-size:21px;margin:12px 0 8px}
+.about-page .steps p{font-size:14px;line-height:1.65}
+.about-page .about-faq .faq-layout{display:grid;grid-template-columns:minmax(0,1fr);max-width:850px;gap:16px}
+.about-page .about-faq .about-section-heading{margin-bottom:0}
+.about-page .about-faq .body-copy{margin:10px auto 0}
+.about-page .about-medical-note{font-size:13px;color:var(--muted);line-height:1.6;text-align:center;margin:4px 0 0}
+@media(max-width:1000px){.about-page .steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.about-page .about-intro{padding:18px 0 26px}.about-page .about-intro .crumb{margin-bottom:10px}.about-page .about-grid, .about-page .steps{grid-template-columns:minmax(0,1fr);gap:16px}.about-page .about-section-heading{margin-bottom:20px}.about-page .about-faq .faq-layout{gap:15px}}
+
+.about-page .about-values{background:var(--surface)}
+.about-page .about-values-carousel{--values-gap:16px;--values-card-width:min(280px,calc(100vw - 56px));min-width:0}
+.about-page .about-values-viewport{overflow:hidden;margin-top:0;padding:3px 0 9px;text-align:left}
+.about-page .about-values-track{display:flex;align-items:stretch;width:max-content;animation:about-values-loop 36s linear infinite}
+.about-page .about-values-group{display:flex;align-items:stretch;gap:var(--values-gap);padding-right:var(--values-gap);flex:none}
+.about-page .about-value-card{flex:0 0 var(--values-card-width);width:var(--values-card-width);min-width:0;min-height:176px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;display:flex;flex-direction:column;align-items:flex-start;gap:11px;box-shadow:0 3px 10px #163d3b06}
+.about-page .about-value-card .tile-icon{flex:0 0 44px;width:44px;height:44px;margin:0}
+.about-page .about-value-card h3{font-size:19px;line-height:1.3;letter-spacing:-.015em;margin:0}
+.about-page .about-value-card p{color:var(--muted);font-size:14px;line-height:1.65;margin:0}
+@media(hover:hover){.about-page .about-values-viewport:hover .about-values-track{animation-play-state:paused}}
+.about-page .about-values-viewport:focus-within .about-values-track{animation-play-state:paused}
+.about-page .about-values-viewport:focus-visible{outline:2px solid var(--primary);outline-offset:4px;border-radius:12px}
+@keyframes about-values-loop{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
+@media(max-width:760px){.about-page .about-values-carousel{--values-gap:12px}.about-page .about-values-track{animation-duration:42s}.about-page .about-value-card{padding:17px;min-height:170px}.about-page .about-value-card h3{font-size:18px}}
+@media(prefers-reduced-motion:reduce){
+  .about-page .about-values-group.about-values-copy{display:none}
+  .about-page .about-values-track{width:100%;animation:none!important;transform:none!important}
+  .about-page .about-values-group{display:grid;width:100%;padding:0;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr))}
+  .about-page .about-value-card{width:auto;min-height:0}
+}
+
+.about-page .about-faq .about-faq-stack{display:grid;grid-template-columns:minmax(0,1fr);width:min(1110px,calc(100% - 80px));max-width:none;gap:28px;align-items:start}
+.about-page .about-faq .about-section-heading{text-align:center;width:100%;min-width:0;margin:0}
+.about-page .about-faq .display-heading{margin:12px 0 0;font-size:clamp(30px,4vw,50px)}
+.about-page .about-faq .body-copy{max-width:70ch;margin:12px auto 0}
+.about-page .about-faq .faq-list{width:100%;min-width:0;gap:10px}
+.about-page .about-faq .faq-list summary{padding:18px 22px;min-height:58px;line-height:1.5;overflow-wrap:anywhere}
+.about-page .about-faq .faq-list summary span{flex:none;line-height:1}
+.about-page .about-faq .faq-list summary:focus-visible{outline:2px solid var(--primary);outline-offset:3px;border-radius:12px}
+.about-page .about-faq .faq-list details p{padding:0 22px 18px;overflow-wrap:anywhere}
+@media(max-width:760px){
+  .about-page .about-faq .about-faq-stack{width:calc(100% - 32px);gap:20px}
+  .about-page .about-faq .display-heading{font-size:clamp(30px,7.5vw,40px)}
+  .about-page .about-faq .faq-list summary{padding:14px 16px;font-size:15px}
+  .about-page .about-faq .faq-list details p{padding:0 16px 16px}
+}
+
+.about-page .about-intro h1{max-width:1000px;margin:10px auto 12px;text-wrap:balance}
+.about-page .about-intro p{max-width:760px;margin:0 auto;line-height:1.65}
+.about-clinic-contact{display:grid;gap:12px;font-style:normal;color:var(--muted);font-size:15px;line-height:1.55;margin:20px 0 6px}
+.about-clinic-contact>div{display:flex;align-items:flex-start;gap:10px;min-width:0}
+.about-clinic-contact svg{flex:none;color:var(--primary);margin-top:3px}
+.about-clinic-contact a{color:var(--primary-dark);overflow-wrap:anywhere}
+@media(max-width:760px){.about-page .about-intro h1{font-size:clamp(29px,7vw,40px)}.about-clinic-contact{font-size:14px}}
+
+
+.about-page .about-purpose-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(18px,3vw,36px); margin-top:26px; }
+.about-page .about-purpose-grid article { min-width:0; padding:22px; border-radius:12px; background:#fff; box-shadow:0 5px 20px #163d3b0c; }
+.about-page .about-purpose-grid h3 { margin:13px 0 10px; font-size:clamp(19px,2vw,24px); }
+.about-page .about-purpose-grid p { color:var(--muted); line-height:1.7; }
+.about-page .about-patient-care .body-copy { margin:14px 0; }
+@media(max-width:760px){.about-page .about-purpose-grid{grid-template-columns:minmax(0,1fr);gap:14px}}
+
+#main .about-page .about-care-photos {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  overflow: visible;
+}
+#main .about-page .about-care-photos .about-clinic-photo {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  min-height: 0;
+  max-height: none;
+  aspect-ratio: auto;
+  object-fit: contain;
+  border-radius: 12px;
+}
+@media (max-width: 480px) {
+  #main .about-page .about-care-photos {
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+  }
+  #main .about-page .about-care-photos .about-clinic-photo:last-child {
+    max-width: 64%;
+  }
+}
