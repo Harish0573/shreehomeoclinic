@@ -383,8 +383,6 @@ main .btn.outline:hover { background: #e6f2e8; }
 main .tile-icon { color: var(--primary-dark); }
 .clinic-footer { background: #000; }
 .clinic-footer-bottom { background: #000; }
-.mobile-bottom-nav { background: #fdfbf5; }
-.mobile-bottom-nav .mobile-nav-tab.is-active { background: #e6f2e8; }
 .clinic-language-panel button[data-selected=true], .clinic-language-panel button:hover { background: #e6f2e8; color: var(--primary); }
 
 /* Hide visual scrollbars on mobile and tablet devices while keeping scrolling functional. */

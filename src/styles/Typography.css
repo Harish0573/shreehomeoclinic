@@ -175,9 +175,8 @@ main .booking-guide .booking-final-actions{background:#fff;border:0;border-top:1
 main .booking-guide .booking-phone{box-shadow:none}
 main .booking-guide .booking-note{border-top-color:var(--line)}
 
-.linden-header.sticky-navigation,.mobile-bottom-nav{box-shadow:none}
+.linden-header.sticky-navigation{box-shadow:none}
 .linden-header .mega-intro,.linden-header .mega-links a:hover{background:#fff}
-.mobile-bottom-nav .mobile-nav-tab.is-active{background:#fff;border-radius:0;box-shadow:inset 0 2px 0 var(--primary)}
 @media(max-width:900px){main .booking-guide .booking-steps li{padding:10px 0}main .booking-guide .booking-top-actions{padding:0}main .booking-guide .booking-final-actions{padding:14px 0 0}}
 
 main section,
@@ -189,7 +188,6 @@ main hr { display: none; }
 .linden-header.sticky-navigation { border-bottom: 1px solid var(--line); }
 
 @media (max-width: 900px) {
-  .mobile-bottom-nav { border-top: 0; }
   .mobile-bottom-nav .mobile-nav-tab span { white-space: normal; overflow-wrap: normal; }
 }
 

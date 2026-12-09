@@ -62,7 +62,7 @@ export default function MobileNavigation() {
               className={`mobile-nav-tab${activeIndex === index ? ' is-active' : ''}`}
             >
               <span className="mobile-nav-icon" aria-hidden="true">
-                <Icon name={icon} size={22} />
+                <Icon name={icon} size={18} />
               </span>
               <span className="mobile-nav-label">
                 <T>{label}</T>
@@ -78,7 +78,7 @@ export default function MobileNavigation() {
           aria-label="Call the clinic"
           title="Call the clinic"
         >
-          <Icon name="phone" size={23} />
+          <Icon name="phone" size={20} />
         </a>
         <a
           className="mobile-contact-whatsapp"
@@ -88,7 +88,7 @@ export default function MobileNavigation() {
           aria-label="Message the clinic on WhatsApp"
           title="WhatsApp"
         >
-          <Icon name="whatsapp" size={25} />
+          <Icon name="whatsapp" size={21} />
         </a>
       </div>
     </>
