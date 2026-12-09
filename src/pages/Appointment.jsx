@@ -1,5 +1,6 @@
 import {T,useLanguage} from '../i18n/LanguageContext';
 import React, { useState } from 'react';
+import { Link } from 'react-router-dom';
 import Icon from '../components/Icon';
 import { clinic, whatsappLink } from '../data/clinic';
 import './Appointment.css';
@@ -31,6 +32,7 @@ export default function Appointment() {
             <a className="btn booking-whatsapp" href={chatLink} target="_blank" rel="noopener noreferrer"><Icon name="whatsapp" size={23}/> <T>{"WhatsApp"}</T></a>
             <a className="btn booking-call" href={phoneLink}><Icon name="phone" size={21}/> <T>{"Call clinic"}</T></a>
           </div>
+          <Link className="booking-email-link" to="/email"><Icon name="mail" size={16}/> <T>{"Or send an email to the clinic"}</T></Link>
         </div>
         <div className="booking-guide-copy booking-guide-steps" data-reveal="left">
           <h2><T>{"How to book an appointment"}</T></h2>

@@ -13,6 +13,7 @@ import { concerns } from "./data/clinic";
 import Contact from "./pages/Contact";
 import Appointment from "./pages/Appointment";
 import Privacy from "./pages/Privacy";
+import EmailClinic from "./pages/EmailClinic";
 import NotFound from "./pages/NotFound";
 // Shared CSS is intentionally loaded after the base page/component styles.
 import "./styles/Global.css";
@@ -29,7 +30,7 @@ import { scrollToLocation, manageCarouselMotion } from "./utils/navigationMotion
 import { installScrollReveal } from "./utils/scrollReveal";
 import { measureViewportChrome } from "./utils/viewportChrome";
 
-const titles = { "/": "Home", "/about": "About Us", "/services": "Services", "/contact": "Contact Us", "/appointment": "Book Appointment", "/privacy": "Privacy Policy", "/consultant": "Our Consultant" };
+const titles = { "/": "Home", "/about": "About Us", "/services": "Services", "/contact": "Contact Us", "/appointment": "Book Appointment", "/privacy": "Privacy Policy", "/consultant": "Our Consultant", "/email": "Email Clinic" };
 function PageNavigation() {
   const {lang,t}=useLanguage();
   useLayoutEffect(() => measureViewportChrome(), []);
@@ -86,6 +87,8 @@ export default function App() {
         <Route path="/appointment" element={<Appointment />} />
         <Route path="/reviews" element={<Navigate to="/#reviews" replace />} />
         <Route path="/privacy" element={<Privacy />} />
+        <Route path="/email" element={<EmailClinic />} />
+        <Route path="/email-us" element={<Navigate to="/email" replace />} />
         <Route path="*" element={<NotFound />} />
       </Routes>
     </main>

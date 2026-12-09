@@ -1,5 +1,6 @@
 import {T} from '../i18n/LanguageContext';
 import React from 'react';
+import { Link } from 'react-router-dom';
 import Icon from './Icon';
 import { clinic, whatsappLink } from '../data/clinic';
 import LocationPanel from './LocationPanel';
@@ -56,6 +57,12 @@ export default function HomeVisit() {
               <div className="home-visit-contact-row">
                 <span className="home-visit-icon"><Icon name="whatsapp" size={20}/></span>
                 <div><h3><T>{"WhatsApp"}</T></h3><a href={whatsappLink()} target="_blank" rel="noopener noreferrer"><T>{"Message us"}</T></a><small><T>{"Consultation enquiries and appointment requests"}</T></small></div>
+              </div>
+            </article>
+            <article className="home-visit-panel visit-contact-card">
+              <div className="home-visit-contact-row">
+                <span className="home-visit-icon"><Icon name="mail" size={20}/></span>
+                <div><h3><T>{"Email"}</T></h3><Link to="/email">{clinic.email}</Link><small><T>{"Send an email via form"}</T></small></div>
               </div>
             </article>
           </div>

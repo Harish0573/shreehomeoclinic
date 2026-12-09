@@ -35,7 +35,7 @@ export default function Contact() {
           </div>
           <div className="contact-info-row">
             <Icon name="mail" size={22}/>
-            <div><h3><T>{"Email"}</T></h3><a href={`mailto:${clinic.email}`}>{clinic.email}</a></div>
+            <div><h3><T>{"Email"}</T></h3><Link to="/email">{clinic.email}</Link><small><Link to="/email"><T>{"Send an email via form"}</T></Link></small></div>
           </div>
           <div className="contact-info-row contact-opening">
             <Icon name="clock" size={22}/>
@@ -51,6 +51,7 @@ export default function Contact() {
             <div className="contact-booking-actions">
               <a className="btn contact-whatsapp" href={whatsappLink(appointmentMessage)} target="_blank" rel="noopener noreferrer"><Icon name="whatsapp" size={20}/> <T>{"WhatsApp us"}</T></a>
               <Link className="btn outline" to="/appointment"><T>{"Book an appointment"}</T> <Icon name="arrow" size={17}/></Link>
+              <Link className="btn outline" to="/email"><Icon name="mail" size={18}/> <T>{"Email the clinic"}</T></Link>
             </div>
           </div>
           <LocationPanel compact />

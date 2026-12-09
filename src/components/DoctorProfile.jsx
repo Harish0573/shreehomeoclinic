@@ -39,7 +39,7 @@ export default function DoctorProfile({compact=false}) {
           <div className="about-experience"><strong>18+</strong><div><b><T>{"Years of professional experience"}</T></b><small><T>{"Practising since 2007"}</T></small></div></div>
           <p className="body-copy"><T>{clinic.bio}</T></p>
           <p className="body-copy"><T>{"At Shree Homeo Care & Counselling Centre, she offers individual consultations, guidance on women’s health and counselling for stress and emotional concerns. Patients can discuss their medical history, follow-up visits and appropriate referrals."}</T></p>
-          <div className="doctor-contact-line"><Icon name="mail" size={20}/><div><small><T>{"Clinic email"}</T></small><a href={`mailto:${clinic.email}`}>{clinic.email}</a></div></div>
+          <div className="doctor-contact-line"><Icon name="mail" size={20}/><div><small><T>{"Clinic email"}</T></small><Link to="/email">{clinic.email}</Link></div></div>
           <div className="actions"><Link className="btn" to="/appointment"><Icon name="calendar" size={18}/> <T>{"Book consultation"}</T></Link><a className="btn outline" href={whatsappLink()} target="_blank" rel="noopener noreferrer"><T>{"Contact clinic"}</T></a></div>
         </div>
       </div>

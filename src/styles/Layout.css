@@ -386,3 +386,23 @@ main .tile-icon { color: var(--primary-dark); }
 .mobile-bottom-nav { background: #fdfbf5; }
 .mobile-bottom-nav .mobile-nav-tab.is-active { background: #e6f2e8; }
 .clinic-language-panel button[data-selected=true], .clinic-language-panel button:hover { background: #e6f2e8; color: var(--primary); }
+
+/* Hide visual scrollbars on mobile and tablet devices while keeping scrolling functional. */
+@media (max-width: 1024px), (hover: none) and (pointer: coarse) {
+  html,
+  body,
+  html *,
+  body * {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+  html::-webkit-scrollbar,
+  body::-webkit-scrollbar,
+  html *::-webkit-scrollbar,
+  body *::-webkit-scrollbar {
+    display: none;
+    width: 0;
+    height: 0;
+  }
+}
+

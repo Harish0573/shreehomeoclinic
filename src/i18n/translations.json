@@ -1734,5 +1734,406 @@
   "Show less": {
     "hi": "कम दिखाएँ",
     "mr": "कमी दाखवा"
+  },
+  "Email Clinic": {
+    "hi": "क्लिनिक को ईमेल करें",
+    "mr": "क्लिनिकला ईमेल करा"
+  },
+  "Email the clinic": {
+    "hi": "क्लिनिक को ईमेल करें",
+    "mr": "क्लिनिकला ईमेल करा"
+  },
+  "Send an email via form": {
+    "hi": "फ़ॉर्म द्वारा ईमेल भेजें",
+    "mr": "फॉर्मद्वारे ईमेल पाठवा"
+  },
+  "Or send an email to the clinic": {
+    "hi": "या क्लिनिक को ईमेल भेजें",
+    "mr": "किंवा क्लिनिकला ईमेल पाठवा"
+  },
+  "EMAIL THE CLINIC": {
+    "hi": "क्लिनिक को ईमेल करें",
+    "mr": "क्लिनिकला ईमेल करा"
+  },
+  "Send an email to Shree Homeo Care": {
+    "hi": "श्री होमियो केयर को ईमेल भेजें",
+    "mr": "श्री होमिओ केअरला ईमेल पाठवा"
+  },
+  "Write directly to our clinic team for general enquiries, appointment timings, or counselling availability. We will reply to your email address as soon as possible.": {
+    "hi": "सामान्य पूछताछ, अपॉइंटमेंट समय या काउंसलिंग उपलब्धता के लिए हमारी क्लिनिक टीम को सीधे लिखें। हम आपके ईमेल पते पर यथाशीघ्र उत्तर देंगे।",
+    "mr": "सामान्य चौकशी, भेटीच्या वेळा किंवा समुपदेशनाच्या उपलब्धतेसाठी आमच्या क्लिनिक टीमला थेट लिहा. आम्ही तुमच्या ईमेल पत्त्यावर शक्य तितक्या लवकर उत्तर देऊ."
+  },
+  "General enquiry": {
+    "hi": "सामान्य पूछताछ",
+    "mr": "सामान्य चौकशी"
+  },
+  "Appointment request": {
+    "hi": "अपॉइंटमेंट अनुरोध",
+    "mr": "भेटीची विनंती"
+  },
+  "Consultation hours & location": {
+    "hi": "परामर्श समय और स्थान",
+    "mr": "सल्लामसलतीच्या वेळा व ठिकाण"
+  },
+  "Personal counselling enquiry": {
+    "hi": "व्यक्तिगत काउंसलिंग पूछताछ",
+    "mr": "वैयक्तिक समुपदेशन चौकशी"
+  },
+  "Compose your enquiry": {
+    "hi": "अपनी पूछताछ लिखें",
+    "mr": "तुमची चौकशी लिहा"
+  },
+  "Recipient:": {
+    "hi": "प्राप्तकर्ता:",
+    "mr": "प्राप्तकर्ता:"
+  },
+  "Full name": {
+    "hi": "पूरा नाम",
+    "mr": "पूर्ण नाव"
+  },
+  "Enter your full name": {
+    "hi": "अपना पूरा नाम लिखें",
+    "mr": "तुमचे पूर्ण नाव लिहा"
+  },
+  "Your email address": {
+    "hi": "आपका ईमेल पता",
+    "mr": "तुमचा ईमेल पत्ता"
+  },
+  "Phone number": {
+    "hi": "फ़ोन नंबर",
+    "mr": "फोन नंबर"
+  },
+  "optional": {
+    "hi": "वैकल्पिक",
+    "mr": "पर्यायी"
+  },
+  "Enquiry topic": {
+    "hi": "पूछताछ का विषय",
+    "mr": "चौकशीचा विषय"
+  },
+  "Subject": {
+    "hi": "विषय",
+    "mr": "विषय"
+  },
+  "e.g. Consultation enquiry or appointment timings": {
+    "hi": "उदा. परामर्श पूछताछ या अपॉइंटमेंट समय",
+    "mr": "उदा. सल्लामसलत चौकशी किंवा भेटीच्या वेळा"
+  },
+  "Your message": {
+    "hi": "आपका संदेश",
+    "mr": "तुमचा संदेश"
+  },
+  "Share your general enquiry, preferred day or timing, or question for the clinic.": {
+    "hi": "अपनी सामान्य पूछताछ, पसंदीदा दिन या समय, या क्लिनिक के लिए प्रश्न साझा करें।",
+    "mr": "तुमची सामान्य चौकशी, पसंतीचा दिवस किंवा वेळ किंवा क्लिनिकसाठी असलेला प्रश्न लिहा."
+  },
+  "Please avoid including sensitive medical records or detailed confidential health history in general email enquiries.": {
+    "hi": "कृपया सामान्य ईमेल पूछताछ में संवेदनशील मेडिकल रिकॉर्ड या विस्तृत गोपनीय स्वास्थ्य इतिहास शामिल न करें।",
+    "mr": "कृपया सामान्य ईमेल चौकशीमध्ये संवेदनशील वैद्यकीय अहवाल किंवा सविस्तर गोपनीय आरोग्य इतिहास समाविष्ट करू नका."
+  },
+  "I understand this form is for general enquiries (not medical emergencies) and I have read the": {
+    "hi": "मैं समझता/समझती हूँ कि यह फ़ॉर्म सामान्य पूछताछ के लिए है (चिकित्सा आपातकाल के लिए नहीं) और मैंने पढ़ लिया है",
+    "mr": "मला समजते की हा फॉर्म सामान्य चौकशीसाठी आहे (वैद्यकीय आपत्कालीन परिस्थितीसाठी नाही) आणि मी वाचले आहे"
+  },
+  "Send email to clinic": {
+    "hi": "क्लिनिक को ईमेल भेजें",
+    "mr": "क्लिनिकला ईमेल पाठवा"
+  },
+  "Sending email…": {
+    "hi": "ईमेल भेजा जा रहा है…",
+    "mr": "ईमेल पाठवला जात आहे…"
+  },
+  "Compose in Gmail": {
+    "hi": "Gmail में लिखें",
+    "mr": "Gmail मध्ये लिहा"
+  },
+  "Open in Gmail": {
+    "hi": "Gmail में खोलें",
+    "mr": "Gmail मध्ये उघडा"
+  },
+  "Open mail app": {
+    "hi": "मेल ऐप खोलें",
+    "mr": "मेल ॲप उघडा"
+  },
+  "Copy message": {
+    "hi": "संदेश कॉपी करें",
+    "mr": "संदेश कॉपी करा"
+  },
+  "Message copied": {
+    "hi": "संदेश कॉपी हो गया",
+    "mr": "संदेश कॉपी झाला"
+  },
+  "Send via WhatsApp": {
+    "hi": "व्हाट्सऐप से भेजें",
+    "mr": "व्हॉट्सॲपद्वारे पाठवा"
+  },
+  "Write another email": {
+    "hi": "एक और ईमेल लिखें",
+    "mr": "आणखी एक ईमेल लिहा"
+  },
+  "Back to Contact Us": {
+    "hi": "संपर्क पेज पर वापस जाएँ",
+    "mr": "संपर्क पृष्ठावर परत जा"
+  },
+  "Your email has been sent": {
+    "hi": "आपका ईमेल भेज दिया गया है",
+    "mr": "तुमचा ईमेल पाठवला गेला आहे"
+  },
+  "Thank you for writing to Shree Homeo Care & Counselling Centre. Your enquiry has been dispatched to": {
+    "hi": "श्री होमियो केयर एवं काउंसलिंग सेंटर को लिखने के लिए धन्यवाद। आपकी पूछताछ भेज दी गई है",
+    "mr": "श्री होमिओ केअर व समुपदेशन केंद्राला लिहिल्याबद्दल धन्यवाद. तुमची चौकशी येथे पाठवण्यात आली आहे"
+  },
+  "Your email is ready to send": {
+    "hi": "आपका ईमेल भेजने के लिए तैयार है",
+    "mr": "तुमचा ईमेल पाठवण्यासाठी तयार आहे"
+  },
+  "Direct web delivery could not complete automatically right now. Use one of the verified options below to send your pre-filled email straight to": {
+    "hi": "इस समय सीधी वेब डिलीवरी स्वतः पूरी नहीं हो सकी। अपना तैयार ईमेल सीधे भेजने के लिए नीचे दिए गए विकल्पों में से किसी एक का उपयोग करें",
+    "mr": "सध्या थेट वेब डिलिव्हरी आपोआप पूर्ण होऊ शकली नाही. तुमचा तयार ईमेल थेट पाठवण्यासाठी खालीलपैकी कोणताही पर्याय वापरा"
+  },
+  "To": {
+    "hi": "प्रति",
+    "mr": "प्रति"
+  },
+  "From": {
+    "hi": "प्रेषक",
+    "mr": "प्रेषक"
+  },
+  "Please enter your full name.": {
+    "hi": "कृपया अपना पूरा नाम दर्ज करें।",
+    "mr": "कृपया तुमचे पूर्ण नाव प्रविष्ट करा."
+  },
+  "Please enter your email address.": {
+    "hi": "कृपया अपना ईमेल पता दर्ज करें।",
+    "mr": "कृपया तुमचा ईमेल पत्ता प्रविष्ट करा."
+  },
+  "Please enter a valid email address.": {
+    "hi": "कृपया एक मान्य ईमेल पता दर्ज करें।",
+    "mr": "कृपया वैध ईमेल पत्ता प्रविष्ट करा."
+  },
+  "Please enter a subject for your email.": {
+    "hi": "कृपया अपने ईमेल का विषय दर्ज करें।",
+    "mr": "कृपया तुमच्या ईमेलचा विषय प्रविष्ट करा."
+  },
+  "Please enter a message (at least 10 characters).": {
+    "hi": "कृपया कम से कम 10 अक्षरों का संदेश लिखें।",
+    "mr": "कृपया किमान १० अक्षरांचा संदेश लिहा."
+  },
+  "Please confirm you have read our Privacy Policy before sending.": {
+    "hi": "कृपया भेजने से पहले पुष्टि करें कि आपने हमारी गोपनीयता नीति पढ़ ली है।",
+    "mr": "कृपया पाठवण्यापूर्वी तुम्ही आमचे गोपनीयता धोरण वाचले असल्याची खात्री करा."
+  },
+  "Direct clinic email": {
+    "hi": "क्लिनिक का सीधा ईमेल",
+    "mr": "क्लिनिकचा थेट ईमेल"
+  },
+  "Copy email address": {
+    "hi": "ईमेल पता कॉपी करें",
+    "mr": "ईमेल पत्ता कॉपी करा"
+  },
+  "Email address copied": {
+    "hi": "ईमेल पता कॉपी हो गया",
+    "mr": "ईमेल पत्ता कॉपी झाला"
+  },
+  "If your device does not open mail links automatically, use the form on this page or open Gmail directly.": {
+    "hi": "यदि आपका डिवाइस मेल लिंक स्वतः नहीं खोलता है, तो इस पेज के फ़ॉर्म का उपयोग करें या सीधे Gmail खोलें।",
+    "mr": "तुमच्या डिव्हाइसवर मेल लिंक आपोआप उघडत नसल्यास, या पृष्ठावरील फॉर्म वापरा किंवा थेट Gmail उघडा."
+  },
+  "Other ways to reach us": {
+    "hi": "हमसे जुड़ने के अन्य तरीके",
+    "mr": "आमच्याशी संपर्क साधण्याचे इतर मार्ग"
+  },
+  "Message us on WhatsApp": {
+    "hi": "व्हाट्सऐप पर संदेश भेजें",
+    "mr": "व्हॉट्सॲपवर संदेश पाठवा"
+  },
+  "Important notice": {
+    "hi": "महत्वपूर्ण सूचना",
+    "mr": "महत्त्वाची सूचना"
+  },
+  "Appointments are confirmed only after the clinic replies. For a medical emergency, please seek urgent medical care rather than waiting for an email reply.": {
+    "hi": "क्लिनिक के उत्तर के बाद ही अपॉइंटमेंट की पुष्टि होती है। चिकित्सा आपातकाल में ईमेल के उत्तर की प्रतीक्षा करने के बजाय तत्काल चिकित्सा सहायता लें।",
+    "mr": "क्लिनिककडून उत्तर मिळाल्यानंतरच भेटीची वेळ निश्चित होते. वैद्यकीय आपत्कालीन परिस्थितीत ईमेलच्या उत्तराची वाट न पाहता तातडीची वैद्यकीय मदत घ्या."
+  },
+  "How Shree Homeo Care & Counselling Centre respects your privacy and handles website enquiries, communications and third-party services.": {
+    "hi": "श्री होमियो केयर एवं काउंसलिंग सेंटर आपकी गोपनीयता का सम्मान कैसे करता है और वेबसाइट पूछताछ, संचार व बाहरी सेवाओं को कैसे संभालता है।",
+    "mr": "श्री होमिओ केअर व समुपदेशन केंद्र तुमच्या गोपनीयतेचा आदर कसा करते आणि वेबसाइट चौकशी, संवाद व बाह्य सेवा कशा हाताळते."
+  },
+  "CONTENTS": {
+    "hi": "विषय-सूची",
+    "mr": "अनुक्रमणिका"
+  },
+  "Effective date": {
+    "hi": "प्रभावी तिथि",
+    "mr": "लागू दिनांक"
+  },
+  "December 2026": {
+    "hi": "दिसंबर 2026",
+    "mr": "डिसेंबर २०२६"
+  },
+  "Our privacy commitment": {
+    "hi": "हमारी गोपनीयता प्रतिबद्धता",
+    "mr": "आमची गोपनीयतेची बांधिलकी"
+  },
+  "Your personal information and health concerns are treated with discretion and respect. This website does not run advertising trackers, does not require user accounts, and does not sell or rent your contact details.": {
+    "hi": "आपकी व्यक्तिगत जानकारी और स्वास्थ्य चिंताओं को पूरी गोपनीयता और सम्मान के साथ देखा जाता है। यह वेबसाइट विज्ञापन ट्रैकर नहीं चलाती, उपयोगकर्ता खाते की आवश्यकता नहीं रखती और आपके संपर्क विवरण कभी नहीं बेचती।",
+    "mr": "तुमची वैयक्तिक माहिती आणि आरोग्यविषयक समस्या अत्यंत गोपनीयतेने व आदराने हाताळल्या जातात. ही वेबसाइट जाहिरात ट्रॅकर्स वापरत नाही, खात्याची आवश्यकता ठेवत नाही आणि तुमची संपर्क माहिती कधीही विकत किंवा भाड्याने देत नाही."
+  },
+  "About this Privacy Policy": {
+    "hi": "इस गोपनीयता नीति के बारे में",
+    "mr": "या गोपनीयता धोरणाबद्दल"
+  },
+  "This Privacy Policy applies to the official website of Shree Homeo Care & Counselling Centre, led by Dr. Rani Chaudhary (BHMS), located at Kathora Road, Siddhivinayak Nagar, Amravati, Maharashtra 444604.": {
+    "hi": "यह गोपनीयता नीति डॉ. रानी चौधरी (BHMS) के नेतृत्व वाले श्री होमियो केयर एवं काउंसलिंग सेंटर (कठोरा रोड, सिद्धिविनायक नगर, अमरावती, महाराष्ट्र 444604) की आधिकारिक वेबसाइट पर लागू होती है।",
+    "mr": "हे गोपनीयता धोरण डॉ. राणी चौधरी (BHMS) यांच्या नेतृत्वाखालील श्री होमिओ केअर व समुपदेशन केंद्र (कठोरा रोड, सिद्धिविनायक नगर, अमरावती, महाराष्ट्र ४४४६०४) यांच्या अधिकृत वेबसाइटला लागू आहे."
+  },
+  "It explains what information may be shared when you browse this website, send an email enquiry, request an appointment by phone or WhatsApp, view embedded maps, or read patient reviews.": {
+    "hi": "यह बताती है कि जब आप इस वेबसाइट को देखते हैं, ईमेल पूछताछ भेजते हैं, फ़ोन या व्हाट्सऐप द्वारा अपॉइंटमेंट माँगते हैं, नक्शा देखते हैं या मरीजों की समीक्षाएँ पढ़ते हैं, तो कौन सी जानकारी साझा हो सकती है।",
+    "mr": "तुम्ही ही वेबसाइट पाहताना, ईमेल चौकशी पाठवताना, फोन किंवा व्हॉट्सॲपद्वारे भेट मागताना, नकाशा पाहताना किंवा रुग्णांचे अभिप्राय वाचताना कोणती माहिती शेअर होऊ शकते हे यात स्पष्ट केले आहे."
+  },
+  "Information we collect and browser storage": {
+    "hi": "हम कौन सी जानकारी एकत्र करते हैं और ब्राउज़र स्टोरेज",
+    "mr": "आम्ही गोळा करत असलेली माहिती आणि ब्राउझर स्टोरेज"
+  },
+  "You can explore all pages, consultation areas, consultant credentials and clinic hours on this website without registering or entering personal data.": {
+    "hi": "आप बिना पंजीकरण या व्यक्तिगत जानकारी दिए इस वेबसाइट के सभी पेज, परामर्श क्षेत्र, चिकित्सक योग्यता और क्लिनिक समय देख सकते हैं।",
+    "mr": "तुम्ही कोणतीही नोंदणी न करता किंवा वैयक्तिक माहिती न देता या वेबसाइटवरील सर्व पृष्ठे, सल्ला क्षेत्रे, डॉक्टरांची पात्रता आणि क्लिनिकच्या वेळा पाहू शकता."
+  },
+  "Email enquiry form:": {
+    "hi": "ईमेल पूछताछ फ़ॉर्म:",
+    "mr": "ईमेल चौकशी फॉर्म:"
+  },
+  "When you submit the Email Clinic form, you voluntarily provide your name, email address, optional phone number, enquiry topic, subject and message so the clinic can respond to you.": {
+    "hi": "जब आप क्लिनिक को ईमेल फ़ॉर्म जमा करते हैं, तो आप स्वेच्छा से अपना नाम, ईमेल पता, वैकल्पिक फ़ोन नंबर, विषय और संदेश देते हैं ताकि क्लिनिक आपको उत्तर दे सके।",
+    "mr": "तुम्ही क्लिनिकला ईमेल फॉर्म सबमिट करता तेव्हा तुमचे नाव, ईमेल पत्ता, पर्यायी फोन नंबर, विषय आणि संदेश स्वेच्छेने देता, जेणेकरून क्लिनिक तुम्हाला उत्तर देऊ शकेल."
+  },
+  "WhatsApp & telephone enquiries:": {
+    "hi": "व्हाट्सऐप और फ़ोन पूछताछ:",
+    "mr": "व्हॉट्सॲप व दूरध्वनी चौकशी:"
+  },
+  "When you choose to message the clinic on WhatsApp or call +91 8308344133, your communication is initiated directly by you. Nothing is transmitted from our appointment guide until you actively send the message or place the call.": {
+    "hi": "जब आप व्हाट्सऐप पर क्लिनिक को संदेश भेजना या +91 8308344133 पर कॉल करना चुनते हैं, तो वह संवाद सीधे आपके द्वारा शुरू होता है। जब तक आप स्वयं संदेश नहीं भेजते या कॉल नहीं करते, कुछ भी प्रेषित नहीं होता।",
+    "mr": "तुम्ही व्हॉट्सॲपवर क्लिनिकला संदेश पाठवण्याचे किंवा +91 8308344133 वर कॉल करण्याचे निवडता, तेव्हा तो संवाद थेट तुमच्याकडून सुरू होतो. तुम्ही स्वतः संदेश पाठवेपर्यंत किंवा कॉल करेपर्यंत कोणतीही माहिती पाठवली जात नाही."
+  },
+  "Language preference storage:": {
+    "hi": "भाषा प्राथमिकता स्टोरेज:",
+    "mr": "भाषा प्राधान्य स्टोरेज:"
+  },
+  "To remember your chosen language (English, Hindi or Marathi), this website stores a single preference value locally in your browser (localStorage). We do not use advertising cookies, behavioural profiling or cross-site tracking.": {
+    "hi": "आपकी चुनी हुई भाषा (अंग्रेज़ी, हिन्दी या मराठी) याद रखने के लिए यह वेबसाइट आपके ब्राउज़र (localStorage) में केवल एक प्राथमिकता मान सहेजती है। हम विज्ञापन कुकीज़ या क्रॉस-साइट ट्रैकिंग का उपयोग नहीं करते।",
+    "mr": "तुम्ही निवडलेली भाषा (इंग्रजी, हिंदी किंवा मराठी) लक्षात ठेवण्यासाठी ही वेबसाइट तुमच्या ब्राउझरमध्ये (localStorage) केवळ एकच प्राधान्य मूल्य साठवते. आम्ही जाहिरात कुकीज किंवा क्रॉस-साइट ट्रॅकिंग वापरत नाही."
+  },
+  "How we use your information": {
+    "hi": "हम आपकी जानकारी का उपयोग कैसे करते हैं",
+    "mr": "आम्ही तुमच्या माहितीचा वापर कसा करतो"
+  },
+  "Information you choose to share with Shree Homeo Care & Counselling Centre is used solely to:": {
+    "hi": "श्री होमियो केयर एवं काउंसलिंग सेंटर के साथ साझा की गई जानकारी का उपयोग केवल निम्नलिखित के लिए किया जाता है:",
+    "mr": "श्री होमिओ केअर व समुपदेशन केंद्रासोबत तुम्ही शेअर केलेल्या माहितीचा वापर केवळ खालील उद्देशांसाठी केला जातो:"
+  },
+  "Respond to your email, WhatsApp or telephone enquiries about consultations, counselling availability or clinic timings.": {
+    "hi": "परामर्श, काउंसलिंग उपलब्धता या क्लिनिक समय के बारे में आपकी ईमेल, व्हाट्सऐप या फ़ोन पूछताछ का उत्तर देने के लिए।",
+    "mr": "सल्लामसलत, समुपदेशन उपलब्धता किंवा क्लिनिकच्या वेळांबद्दलच्या तुमच्या ईमेल, व्हॉट्सॲप किंवा फोन चौकशीला उत्तर देण्यासाठी."
+  },
+  "Schedule, confirm or reschedule an in-person clinic visit.": {
+    "hi": "क्लिनिक में व्यक्तिगत भेंट तय करने, पुष्टि करने या समय बदलने के लिए।",
+    "mr": "प्रत्यक्ष क्लिनिक भेटीचे नियोजन, पुष्टी किंवा वेळ बदलण्यासाठी."
+  },
+  "Provide practical visit guidance, directions or requested clinic information.": {
+    "hi": "व्यावहारिक भेंट मार्गदर्शन, दिशा-निर्देश या माँगी गई क्लिनिक जानकारी प्रदान करने के लिए।",
+    "mr": "भेटीसाठी उपयुक्त मार्गदर्शन, मार्गदर्शक माहिती किंवा विचारलेली क्लिनिक माहिती देण्यासाठी."
+  },
+  "We never sell, trade, or share your personal contact details with third parties for marketing or promotional purposes.": {
+    "hi": "हम मार्केटिंग या प्रचार उद्देश्यों के लिए आपके व्यक्तिगत संपर्क विवरण कभी किसी तीसरे पक्ष को नहीं बेचते या साझा नहीं करते।",
+    "mr": "विपणन किंवा जाहिरातीच्या उद्देशाने आम्ही तुमची वैयक्तिक संपर्क माहिती कोणत्याही तृतीय पक्षाला कधीही विकत किंवा शेअर करत नाही."
+  },
+  "Health & sensitive medical information": {
+    "hi": "स्वास्थ्य और संवेदनशील चिकित्सा जानकारी",
+    "mr": "आरोग्य व संवेदनशील वैद्यकीय माहिती"
+  },
+  "Please avoid sending detailed medical histories, diagnostic reports, prescription scans, or highly sensitive personal information through the general website email form or an initial WhatsApp enquiry.": {
+    "hi": "कृपया सामान्य वेबसाइट ईमेल फ़ॉर्म या प्रारंभिक व्हाट्सऐप पूछताछ के माध्यम से विस्तृत चिकित्सा इतिहास, जाँच रिपोर्ट, प्रिस्क्रिप्शन स्कैन या अत्यधिक संवेदनशील व्यक्तिगत जानकारी भेजने से बचें।",
+    "mr": "कृपया सामान्य वेबसाइट ईमेल फॉर्म किंवा सुरुवातीच्या व्हॉट्सॲप चौकशीद्वारे सविस्तर वैद्यकीय इतिहास, तपासणी अहवाल, प्रिस्क्रिप्शन किंवा अत्यंत संवेदनशील वैयक्तिक माहिती पाठवणे टाळा."
+  },
+  "Detailed health discussions, medical reports and personal counselling conversations are handled confidentially in person during your scheduled consultation with Dr. Rani Chaudhary. Website enquiries are not monitored for medical emergencies—in an emergency, seek urgent medical care immediately.": {
+    "hi": "विस्तृत स्वास्थ्य चर्चा, मेडिकल रिपोर्ट और व्यक्तिगत काउंसलिंग बातचीत डॉ. रानी चौधरी के साथ आपके निर्धारित परामर्श के दौरान गोपनीय रूप से की जाती है। वेबसाइट पूछताछ चिकित्सा आपातकाल के लिए निगरानी में नहीं रहती—आपातकाल में तुरंत चिकित्सा सहायता लें।",
+    "mr": "सविस्तर आरोग्य चर्चा, वैद्यकीय अहवाल आणि वैयक्तिक समुपदेशन संवाद डॉ. राणी चौधरी यांच्यासोबतच्या प्रत्यक्ष सल्लामसलतीदरम्यान गोपनीयतेने हाताळले जातात. वेबसाइट चौकशीवर वैद्यकीय आपत्कालीन परिस्थितीसाठी लक्ष ठेवले जात नाही—आपत्कालीन स्थितीत तात्काळ वैद्यकीय मदत घ्या."
+  },
+  "Third-party services used on this website": {
+    "hi": "इस वेबसाइट पर उपयोग की जाने वाली बाहरी सेवाएँ",
+    "mr": "या वेबसाइटवर वापरल्या जाणाऱ्या तृतीय-पक्ष सेवा"
+  },
+  "Certain helpful features on this website connect to trusted external services governed by their own privacy policies:": {
+    "hi": "इस वेबसाइट की कुछ उपयोगी सुविधाएँ विश्वसनीय बाहरी सेवाओं से जुड़ती हैं जो अपनी गोपनीयता नीतियों के अधीन हैं:",
+    "mr": "या वेबसाइटवरील काही उपयुक्त सुविधा विश्वासार्ह बाह्य सेवांशी जोडलेल्या आहेत, ज्या त्यांच्या स्वतःच्या गोपनीयता धोरणांनुसार कार्य करतात:"
+  },
+  "Google Maps:": {
+    "hi": "Google Maps:",
+    "mr": "Google Maps:"
+  },
+  "Our Home, Contact and Footer sections include embedded Google Maps and direction links to help you locate the clinic. Interacting with or loading Google Maps is governed by Google’s privacy policy and terms.": {
+    "hi": "क्लिनिक का स्थान खोजने में मदद के लिए हमारे होम, संपर्क और फ़ुटर अनुभाग में Google Maps और दिशा लिंक शामिल हैं। Google Maps लोड या उपयोग करना Google की गोपनीयता नीति और शर्तों के अधीन है।",
+    "mr": "क्लिनिकचे ठिकाण शोधण्यासाठी आमच्या मुख्यपृष्ठ, संपर्क आणि फूटर विभागात Google Maps व दिशादर्शक दुवे आहेत. Google Maps लोड करणे किंवा वापरणे हे Google च्या गोपनीयता धोरण व अटींच्या अधीन आहे."
+  },
+  "Google Reviews:": {
+    "hi": "Google समीक्षाएँ:",
+    "mr": "Google अभिप्राय:"
+  },
+  "Public patient review snippets are retrieved on demand through a read-only website endpoint connected to Google Places. This endpoint does not collect visitor or appointment data. Clicking reviewer links opens Google Maps.": {
+    "hi": "सार्वजनिक मरीज समीक्षाएँ आवश्यकता अनुसार Google Places से जुड़े केवल-पढ़ने वाले वेबसाइट एंडपॉइंट से प्राप्त की जाती हैं। यह आगंतुक या अपॉइंटमेंट डेटा एकत्र नहीं करता। समीक्षक लिंक पर क्लिक करने से Google Maps खुलता है।",
+    "mr": "सार्वजनिक रुग्ण अभिप्राय गरजेनुसार Google Places शी जोडलेल्या केवळ-वाचनासाठी असलेल्या वेबसाइट एंडपॉइंटद्वारे मिळवले जातात. हा एंडपॉइंट अभ्यागत किंवा भेटीची माहिती गोळा करत नाही. अभिप्राय लिंकवर क्लिक केल्यास Google Maps उघडते."
+  },
+  "Email delivery & webmail links:": {
+    "hi": "ईमेल डिलीवरी और वेबमेल लिंक:",
+    "mr": "ईमेल डिलिव्हरी व वेबमेल दुवे:"
+  },
+  "Messages submitted through our Email Clinic form are routed solely for delivery to the clinic’s official inbox (shreehomeoclinic26@gmail.com). Choosing Gmail or your device mail app opens your own email provider.": {
+    "hi": "हमारे ईमेल फ़ॉर्म के माध्यम से भेजे गए संदेश केवल क्लिनिक के आधिकारिक इनबॉक्स (shreehomeoclinic26@gmail.com) तक पहुँचाने के लिए भेजे जाते हैं। Gmail या डिवाइस मेल ऐप चुनने पर आपका स्वयं का ईमेल प्रदाता खुलता है।",
+    "mr": "आमच्या ईमेल फॉर्मद्वारे पाठवलेले संदेश केवळ क्लिनिकच्या अधिकृत इनबॉक्सवर (shreehomeoclinic26@gmail.com) पोहोचवण्यासाठी पाठवले जातात. Gmail किंवा डिव्हाइस मेल ॲप निवडल्यास तुमचा स्वतःचा ईमेल प्रदाता उघडतो."
+  },
+  "WhatsApp & social media links:": {
+    "hi": "व्हाट्सऐप और सोशल मीडिया लिंक:",
+    "mr": "व्हॉट्सॲप व सोशल मीडिया दुवे:"
+  },
+  "Clicking WhatsApp, Facebook or Instagram links takes you to those external platforms, which operate under their respective privacy policies.": {
+    "hi": "व्हाट्सऐप, फ़ेसबुक या इंस्टाग्राम लिंक पर क्लिक करने पर आप उन बाहरी प्लेटफ़ॉर्म पर जाते हैं, जो अपनी संबंधित गोपनीयता नीतियों के अनुसार काम करते हैं।",
+    "mr": "व्हॉट्सॲप, फेसबुक किंवा इंस्टाग्राम लिंकवर क्लिक केल्यास तुम्ही त्या बाह्य प्लॅटफॉर्मवर जाता, जे त्यांच्या स्वतःच्या गोपनीयता धोरणांनुसार चालतात."
+  },
+  "Learn more about how Google handles map and review services in the": {
+    "hi": "Google नक्शा और समीक्षा सेवाओं को कैसे संभालता है, इस बारे में अधिक जानें",
+    "mr": "Google नकाशा व अभिप्राय सेवा कशा हाताळते याबद्दल अधिक माहिती येथे पहा"
+  },
+  "Illustrative photos & patient confidentiality": {
+    "hi": "उदाहरणात्मक तस्वीरें और मरीज गोपनीयता",
+    "mr": "प्रातिनिधिक छायाचित्रे व रुग्ण गोपनीयता"
+  },
+  "To protect the dignity and privacy of our patients, consultation and family lifestyle photographs shown across this website are AI-generated illustrative images rather than photographs of actual clinic patients.": {
+    "hi": "मरीजों की गरिमा और गोपनीयता की रक्षा के लिए, इस वेबसाइट पर दिखाई गई परामर्श और पारिवारिक जीवनशैली की तस्वीरें वास्तविक मरीजों की नहीं बल्कि AI द्वारा निर्मित उदाहरणात्मक छवियाँ हैं।",
+    "mr": "रुग्णांची प्रतिष्ठा आणि गोपनीयता जपण्यासाठी, या वेबसाइटवर दाखवलेली सल्लामसलत आणि कौटुंबिक जीवनशैलीची छायाचित्रे प्रत्यक्ष रुग्णांची नसून AI द्वारे तयार केलेली प्रातिनिधिक चित्रे आहेत."
+  },
+  "Information published on this website is intended for general health awareness and consultation preparation and is not a substitute for professional medical diagnosis or evidence-based medical treatment.": {
+    "hi": "इस वेबसाइट पर प्रकाशित जानकारी सामान्य स्वास्थ्य जागरूकता और परामर्श की तैयारी के लिए है, तथा पेशेवर चिकित्सा निदान या प्रमाण-आधारित चिकित्सा उपचार का विकल्प नहीं है।",
+    "mr": "या वेबसाइटवर प्रकाशित माहिती सामान्य आरोग्य जागरूकता आणि सल्लामसलतीच्या तयारीसाठी आहे; ती व्यावसायिक वैद्यकीय निदान किंवा पुराव्याधारित वैद्यकीय उपचाराचा पर्याय नाही."
+  },
+  "Data retention, security & your rights": {
+    "hi": "डेटा संधारण, सुरक्षा और आपके अधिकार",
+    "mr": "डेटा संधारण, सुरक्षा व तुमचे हक्क"
+  },
+  "We retain enquiry emails and contact correspondence only for as long as reasonably needed to answer your enquiry, coordinate clinic visits, or meet applicable legal and professional obligations.": {
+    "hi": "हम पूछताछ ईमेल और संपर्क पत्राचार केवल उतने ही समय तक रखते हैं जितना आपकी पूछताछ का उत्तर देने, क्लिनिक भेंट के समन्वय या लागू कानूनी व पेशेवर दायित्वों के लिए आवश्यक हो।",
+    "mr": "तुमच्या चौकशीला उत्तर देण्यासाठी, क्लिनिक भेटींचे समन्वय साधण्यासाठी किंवा लागू कायदेशीर व व्यावसायिक जबाबदाऱ्या पूर्ण करण्यासाठी जितक्या कालावधीची आवश्यकता आहे तितक्याच काळासाठी आम्ही चौकशी ईमेल व संपर्क नोंदी ठेवतो."
+  },
+  "You may contact the clinic at any time to ask what contact information we hold from your website enquiry, or to request correction or deletion of your enquiry details.": {
+    "hi": "आप किसी भी समय क्लिनिक से संपर्क करके पूछ सकते हैं कि आपकी वेबसाइट पूछताछ से हमारे पास कौन सी संपर्क जानकारी है, या उसे सुधारने या हटाने का अनुरोध कर सकते हैं।",
+    "mr": "तुमच्या वेबसाइट चौकशीतून आमच्याकडे कोणती संपर्क माहिती आहे हे विचारण्यासाठी किंवा ती माहिती दुरुस्त अथवा हटवण्याची विनंती करण्यासाठी तुम्ही कधीही क्लिनिकशी संपर्क साधू शकता."
+  },
+  "Policy updates & contacting the clinic": {
+    "hi": "नीति अपडेट और क्लिनिक से संपर्क",
+    "mr": "धोरणातील बदल व क्लिनिकशी संपर्क"
+  },
+  "We may update this Privacy Policy periodically if clinic practices or website features change. The latest version will always be published on this page with an updated effective date.": {
+    "hi": "क्लिनिक की कार्यप्रणाली या वेबसाइट की सुविधाओं में बदलाव होने पर हम इस गोपनीयता नीति को समय-समय पर अपडेट कर सकते हैं। नवीनतम संस्करण हमेशा अद्यतन प्रभावी तिथि के साथ इस पेज पर प्रकाशित रहेगा।",
+    "mr": "क्लिनिकच्या कार्यपद्धती किंवा वेबसाइट सुविधांमध्ये बदल झाल्यास आम्ही हे गोपनीयता धोरण वेळोवेळी अद्ययावत करू शकतो. नवीनतम आवृत्ती नेहमीच अद्ययावत लागू दिनांकासह या पृष्ठावर प्रकाशित केली जाईल."
   }
 }
+

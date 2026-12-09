@@ -122,3 +122,6 @@
   .booking-guide .booking-final-actions{flex-direction:column;gap:9px;padding:12px}
   .booking-guide .booking-final-actions .booking-direct-actions{width:100%}
 }
+.booking-guide .booking-email-link{display:flex;align-items:center;justify-content:center;gap:7px;margin-top:11px;padding:7px 8px;font-size:13px;font-weight:600;color:var(--primary-dark);text-decoration:underline;text-underline-offset:3px;border-radius:6px}
+.booking-guide .booking-email-link:hover{color:var(--primary);background:var(--blue-light)}
+

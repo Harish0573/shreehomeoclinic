@@ -16,6 +16,7 @@ export default function Footer(){
   const quickLinks = [
     ['Home','/'], ['About us','/about'], ['Services','/services'],
     ['Our Consultant','/consultant'], ['Contact us','/contact'],
+    ['Email Clinic','/email'], ['Privacy Policy','/privacy'],
   ];
   return <footer className="clinic-footer">
     <div className="container clinic-footer-inner">
@@ -40,7 +41,7 @@ export default function Footer(){
         <h2><T>{"Contact us"}</T></h2>
         <ul>
           <li><a href={`tel:${clinic.phone.replace(/[^+\d]/g,'')}`}>{clinic.phone}</a></li>
-          <li><a href={`mailto:${clinic.email}`}>{clinic.email}</a></li>
+          <li><Link to="/email">{clinic.email}</Link></li>
         </ul>
       </div>
       <div className="clinic-footer-column clinic-footer-map">

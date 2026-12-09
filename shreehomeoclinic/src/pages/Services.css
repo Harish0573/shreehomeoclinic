@@ -1,0 +1,61 @@
+
+.treatment-list .treatment-panel--illustrated {display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-items:center;gap:clamp(20px,3vw,40px)}
+.treatment-panel--illustrated .condition-copy {min-width:0}
+.treatment-panel--illustrated .condition-copy ul {grid-template-columns:repeat(2,minmax(0,1fr))}
+.treatment-panel--illustrated .condition-photo {margin:0;min-width:0;border-radius:16px;overflow:hidden;background:#eff9f7}
+.treatment-panel--illustrated .condition-photo img {display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:center}
+@media(max-width:760px){.treatment-list .treatment-panel--illustrated{grid-template-columns:minmax(0,1fr);gap:20px}.treatment-panel--illustrated .condition-photo{grid-row:1}}
+@media(max-width:480px){.treatment-panel--illustrated .condition-copy ul{grid-template-columns:minmax(0,1fr)}}
+
+main .service-preparation-grid { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); align-items:center; gap:clamp(20px,5vw,64px); }
+main .service-preparation-grid img { display:block; width:100%; height:auto; aspect-ratio:16/9; object-fit:cover; border-radius:12px; }
+main .service-preparation-grid .body-copy { margin:14px 0; }
+main .treatment-list .treatment-panel--illustrated .condition-photo img { aspect-ratio:16/10; object-fit:cover; }
+main .treatment-panel--illustrated .condition-visit-note { margin:18px 0 22px; }
+main .condition-visit-note h4 { margin:0 0 5px; }
+main .condition-visit-note p { margin:0; }
+@media(min-width:761px){main .treatment-list .treatment-panel--reverse{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr)}main .treatment-panel--reverse .condition-photo{grid-column:1;grid-row:1}main .treatment-panel--reverse .condition-copy{grid-column:2;grid-row:1}}
+@media(max-width:760px){main .service-preparation-grid{grid-template-columns:minmax(0,1fr)}}
+
+main .service-preparation-photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:stretch;min-width:0}
+main .service-preparation-photos img{width:100%;height:100%;aspect-ratio:1;object-fit:cover;border-radius:12px}
+@media(max-width:420px){main .service-preparation-photos{gap:8px}}
+
+#main .services-overview .service-tools {
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+#main .services-overview .nature-service-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: stretch;
+  gap: clamp(12px, 1.6vw, 20px);
+  margin-top: 22px;
+}
+#main .services-overview .nature-service-card { min-width: 0; }
+#main .services-overview .nature-service-art {
+  aspect-ratio: 16 / 10;
+  margin: 8px 8px 0;
+}
+#main .services-overview .nature-service-body {
+  min-width: 0;
+  padding: clamp(12px, 1.4vw, 18px);
+  overflow-wrap: anywhere;
+}
+#main .services-overview .nature-service-body h3 {
+  font-size: clamp(17px, 1.5vw, 21px);
+  line-height: 1.35;
+}
+#main .services-overview .nature-art-label {
+  max-width: calc(100% - 16px);
+  white-space: normal;
+}
+@media (max-width: 999px) {
+  #main .services-overview .nature-service-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 520px) {
+  #main .services-overview .nature-service-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
