@@ -1,7 +1,7 @@
 
 html { scroll-behavior: auto; scroll-padding-top: calc(var(--nav-height, 84px) + 12px); }
 
-.linden-nav > a, .linden-mega-toggle, .mobile-nav-tab, .text-link {
+.linden-nav > a, .linden-mega-toggle, .text-link {
   transition: color 150ms ease, background-color 150ms ease;
 }
 .linden-nav > a::after { transform-origin: left; }
@@ -9,10 +9,10 @@ html { scroll-behavior: auto; scroll-padding-top: calc(var(--nav-height, 84px) +
 @keyframes clinic-nav-line { from { transform: scaleX(.4); opacity: .45; } to { transform: scaleX(1); opacity: 1; } }
 .linden-mega { animation: clinic-menu-enter 160ms ease-out both; }
 @keyframes clinic-menu-enter { from { opacity: .7; transform: translateY(-4px); } to { opacity: 1; transform: translateY(0); } }
-main .btn, .linden-book, .mobile-floating-contact a {
+main .btn, .linden-book {
   transition: color 150ms ease, background-color 150ms ease, border-color 150ms ease, transform 130ms ease;
 }
-main .btn:active, .linden-book:active, .mobile-floating-contact a:active { transform: scale(.98); }
+main .btn:active, .linden-book:active { transform: scale(.98); }
 main .faq-list summary { transition: color 150ms ease; }
 main .faq-list summary span { transition: transform 160ms ease; }
 main .faq-list details[open] > p { animation: clinic-faq-enter 180ms ease-out both; }
@@ -24,9 +24,62 @@ main .about-page .about-values-viewport.motion-offscreen .about-values-track { a
   main .btn:active, .linden-book:active { transform: scale(.98); }
 }
 @media (prefers-reduced-motion: reduce) {
-  .linden-nav > a.active::after, .linden-mega, main .faq-list details[open] > p { animation: none !important; }
-  main .btn, .linden-book, .mobile-floating-contact a, .linden-nav > a, .linden-mega-toggle, .mobile-nav-tab, .text-link, main .faq-list summary, main .faq-list summary span { transition: none !important; }
-  main .btn:active, .linden-book:active, .mobile-floating-contact a:active { transform: none; }
+  .linden-nav > a.active::after, .linden-mega, main .faq-list details[open] > p,
+  .page-transition-view.is-forward, .page-transition-view.is-backward, .page-transition-view.is-fade { animation: none !important; }
+  main .btn, .linden-book, .linden-nav > a, .linden-mega-toggle, .text-link, main .faq-list summary, main .faq-list summary span { transition: none !important; }
+  main .btn:active, .linden-book:active { transform: none; }
+}
+
+.page-transition-view {
+  min-width: 0;
+}
+
+.page-transition-view.is-forward {
+  animation: clinic-page-forward 320ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  will-change: opacity, transform;
+}
+
+.page-transition-view.is-backward {
+  animation: clinic-page-backward 320ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  will-change: opacity, transform;
+}
+
+.page-transition-view.is-fade {
+  animation: clinic-page-fade 280ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  will-change: opacity, transform;
+}
+
+@keyframes clinic-page-forward {
+  from {
+    opacity: 0;
+    transform: translate3d(20px, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes clinic-page-backward {
+  from {
+    opacity: 0;
+    transform: translate3d(-20px, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes clinic-page-fade {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 8px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
 }
 
 #main .reveal-pending { opacity: 0; }

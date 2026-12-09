@@ -62,8 +62,42 @@ function PageNavigation() {
   useEffect(() => manageCarouselMotion(document.getElementById("main")), [pathname]);
   return null;
 }
+const routeOrder = {
+  "/": 0,
+  "/about": 1,
+  "/services": 2,
+  "/consultant": 3,
+  "/contact": 4,
+  "/email": 4.5,
+  "/appointment": 5,
+  "/privacy": 6,
+};
+
+function getRouteRank(pathname) {
+  const clean = pathname.replace(/\/+$/, "").toLowerCase() || "/";
+  if (Object.hasOwn(routeOrder, clean)) return routeOrder[clean];
+  if (clean.startsWith("/services/")) return 2.5;
+  return 7;
+}
+
 export default function App() {
   const location = useLocation();
+  const navigationType = useNavigationType();
+  const currentPath = location.pathname.replace(/\/+$/, "").toLowerCase() || "/";
+  const transitionRef = useRef({ path: currentPath, direction: "none" });
+
+  if (transitionRef.current.path !== currentPath) {
+    const prevRank = getRouteRank(transitionRef.current.path);
+    const nextRank = getRouteRank(currentPath);
+    let direction = "fade";
+    if (nextRank > prevRank) direction = "forward";
+    else if (nextRank < prevRank) direction = "backward";
+    else if (navigationType === "POP") direction = "backward";
+    transitionRef.current = { path: currentPath, direction };
+  }
+
+  const transitionDirection = transitionRef.current.direction;
+
   // Redirect old single-page bookmarks (e.g. /#appointment).
   const legacy = location.hash.slice(1);
   if (location.pathname === "/" && ["home","about","services","consultant","contact","appointment"].includes(legacy)) {
@@ -75,22 +109,27 @@ export default function App() {
     <a className="skip" href="#main"><T>{"Skip to content"}</T></a>
     <Header />
     <main id="main" tabIndex={-1}>
-      <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/about" element={<About />} />
-        <Route path="/services" element={<Services />} />
-        <Route path="/services/:conditionId" element={<ConditionDetail />} />
-        <Route path="/consultant" element={<OurConsultant />} />
-        <Route path="/blogs" element={<Navigate to="/" replace />} />
-        <Route path="/contact" element={<Contact />} />
-        <Route path="/patient-information" element={<Navigate to="/consultant" replace />} />
-        <Route path="/appointment" element={<Appointment />} />
-        <Route path="/reviews" element={<Navigate to="/#reviews" replace />} />
-        <Route path="/privacy" element={<Privacy />} />
-        <Route path="/email" element={<EmailClinic />} />
-        <Route path="/email-us" element={<Navigate to="/email" replace />} />
-        <Route path="*" element={<NotFound />} />
-      </Routes>
+      <div
+        key={currentPath}
+        className={`page-transition-view${transitionDirection !== "none" ? ` is-${transitionDirection}` : ""}`}
+      >
+        <Routes location={location}>
+          <Route path="/" element={<Home />} />
+          <Route path="/about" element={<About />} />
+          <Route path="/services" element={<Services />} />
+          <Route path="/services/:conditionId" element={<ConditionDetail />} />
+          <Route path="/consultant" element={<OurConsultant />} />
+          <Route path="/blogs" element={<Navigate to="/" replace />} />
+          <Route path="/contact" element={<Contact />} />
+          <Route path="/patient-information" element={<Navigate to="/consultant" replace />} />
+          <Route path="/appointment" element={<Appointment />} />
+          <Route path="/reviews" element={<Navigate to="/#reviews" replace />} />
+          <Route path="/privacy" element={<Privacy />} />
+          <Route path="/email" element={<EmailClinic />} />
+          <Route path="/email-us" element={<Navigate to="/email" replace />} />
+          <Route path="*" element={<NotFound />} />
+        </Routes>
+      </div>
     </main>
     <Footer />
     <MobileNavigation />

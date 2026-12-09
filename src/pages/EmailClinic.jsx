@@ -2,36 +2,20 @@ import React, { useState, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import { T, useLanguage } from '../i18n/LanguageContext';
 import Icon from '../components/Icon';
-import { clinic, concerns, whatsappLink } from '../data/clinic';
+import { clinic, whatsappLink } from '../data/clinic';
 import './EmailClinic.css';
-
-const topicOptions = [
-  'General enquiry',
-  'Appointment request',
-  'Consultation hours & location',
-  'Personal counselling enquiry',
-  ...concerns.map((c) => c.title),
-];
 
 const initialForm = {
   name: '',
-  email: '',
   phone: '',
-  topic: 'General enquiry',
-  subject: '',
   message: '',
-  consent: false,
   website: '',
 };
-
-const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
 function buildFormattedBody(form) {
   const lines = [
     `Name: ${form.name.trim()}`,
-    `Email: ${form.email.trim()}`,
     form.phone.trim() ? `Phone: ${form.phone.trim()}` : null,
-    `Topic: ${form.topic}`,
     '',
     'Message:',
     form.message.trim(),
@@ -61,7 +45,7 @@ export default function EmailClinic() {
   const [form, setForm] = useState(initialForm);
   const [errors, setErrors] = useState({});
   const [submitting, setSubmitting] = useState(false);
-  const [result, setResult] = useState(null); // { mode: 'sent' | 'ready', summary, subject, body, note? }
+  const [result, setResult] = useState(null);
   const [copiedEmail, setCopiedEmail] = useState(false);
   const [copiedMessage, setCopiedMessage] = useState(false);
   const statusRef = useRef(null);
@@ -82,17 +66,9 @@ export default function EmailClinic() {
   const validate = () => {
     const next = {};
     if (!form.name.trim()) next.name = 'Please enter your full name.';
-    if (!form.email.trim()) {
-      next.email = 'Please enter your email address.';
-    } else if (!emailPattern.test(form.email.trim())) {
-      next.email = 'Please enter a valid email address.';
-    }
-    if (!form.subject.trim()) next.subject = 'Please enter a subject for your email.';
+    if (!form.phone.trim()) next.phone = 'Please enter your phone number.';
     if (!form.message.trim() || form.message.trim().length < 10) {
       next.message = 'Please enter a message (at least 10 characters).';
-    }
-    if (!form.consent) {
-      next.consent = 'Please confirm you have read our Privacy Policy before sending.';
     }
     return next;
   };
@@ -141,7 +117,7 @@ export default function EmailClinic() {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
-    if (form.website) return; // Honeypot spam check
+    if (form.website) return;
 
     const validationErrors = validate();
     if (Object.keys(validationErrors).length > 0) {
@@ -151,14 +127,11 @@ export default function EmailClinic() {
       return;
     }
 
-    const composedSubject = `[${form.topic}] ${form.subject.trim()}`;
+    const composedSubject = `Enquiry from ${form.name.trim()}`;
     const composedBody = buildFormattedBody(form);
     const summary = {
       name: form.name.trim(),
-      email: form.email.trim(),
       phone: form.phone.trim(),
-      topic: form.topic,
-      subject: form.subject.trim(),
       message: form.message.trim(),
     };
 
@@ -174,13 +147,9 @@ export default function EmailClinic() {
         },
         body: JSON.stringify({
           name: summary.name,
-          email: summary.email,
-          phone: summary.phone || 'Not provided',
-          topic: summary.topic,
-          subject: summary.subject,
+          phone: summary.phone,
           message: summary.message,
           _subject: composedSubject,
-          _replyto: summary.email,
           _template: 'table',
           _captcha: 'false',
         }),
@@ -247,13 +216,10 @@ export default function EmailClinic() {
         <header className="email-clinic-heading">
           <span className="eyebrow"><T>{"EMAIL THE CLINIC"}</T></span>
           <h1 id="email-clinic-title"><T>{"Send an email to Shree Homeo Care"}</T></h1>
-          <p>
-            <T>{"Write directly to our clinic team for general enquiries, appointment timings, or counselling availability. We will reply to your email address as soon as possible."}</T>
-          </p>
         </header>
 
         <div className="email-clinic-grid">
-          <div className="email-form-card" data-reveal="left">
+          <div className="email-form-card">
             {result ? (
               <div
                 className="email-result-panel"
@@ -291,7 +257,7 @@ export default function EmailClinic() {
                   </div>
                   <div>
                     <dt><T>{"From"}</T></dt>
-                    <dd>{result.summary.name} ({result.summary.email})</dd>
+                    <dd>{result.summary.name}</dd>
                   </div>
                   {result.summary.phone && (
                     <div>
@@ -299,14 +265,6 @@ export default function EmailClinic() {
                       <dd>{result.summary.phone}</dd>
                     </div>
                   )}
-                  <div>
-                    <dt><T>{"Enquiry topic"}</T></dt>
-                    <dd><T>{result.summary.topic}</T></dd>
-                  </div>
-                  <div>
-                    <dt><T>{"Subject"}</T></dt>
-                    <dd>{result.summary.subject}</dd>
-                  </div>
                   <div className="email-summary-message">
                     <dt><T>{"Message"}</T></dt>
                     <dd>{result.summary.message}</dd>
@@ -403,33 +361,8 @@ export default function EmailClinic() {
                   </div>
 
                   <div className="email-field">
-                    <label htmlFor="email-field-email">
-                      <T>{"Your email address"}</T> <span className="required-mark" aria-hidden="true">*</span>
-                    </label>
-                    <input
-                      id="email-field-email"
-                      name="email"
-                      type="email"
-                      autoComplete="email"
-                      placeholder="you@example.com"
-                      value={form.email}
-                      onChange={(e) => updateField('email', e.target.value)}
-                      aria-invalid={Boolean(errors.email)}
-                      aria-describedby={errors.email ? 'error-email' : undefined}
-                      required
-                    />
-                    {errors.email && (
-                      <span id="error-email" className="field-error" role="alert">
-                        <T>{errors.email}</T>
-                      </span>
-                    )}
-                  </div>
-                </div>
-
-                <div className="email-form-row">
-                  <div className="email-field">
                     <label htmlFor="email-field-phone">
-                      <T>{"Phone number"}</T> <span className="optional-mark">(<T>{"optional"}</T>)</span>
+                      <T>{"Phone number"}</T> <span className="required-mark" aria-hidden="true">*</span>
                     </label>
                     <input
                       id="email-field-phone"
@@ -439,48 +372,16 @@ export default function EmailClinic() {
                       placeholder="+91 98XXXXXXXX"
                       value={form.phone}
                       onChange={(e) => updateField('phone', e.target.value)}
+                      aria-invalid={Boolean(errors.phone)}
+                      aria-describedby={errors.phone ? 'error-phone' : undefined}
+                      required
                     />
+                    {errors.phone && (
+                      <span id="error-phone" className="field-error" role="alert">
+                        <T>{errors.phone}</T>
+                      </span>
+                    )}
                   </div>
-
-                  <div className="email-field">
-                    <label htmlFor="email-field-topic">
-                      <T>{"Enquiry topic"}</T>
-                    </label>
-                    <select
-                      id="email-field-topic"
-                      name="topic"
-                      value={form.topic}
-                      onChange={(e) => updateField('topic', e.target.value)}
-                    >
-                      {topicOptions.map((option) => (
-                        <option key={option} value={option}>
-                          {t(option)}
-                        </option>
-                      ))}
-                    </select>
-                  </div>
-                </div>
-
-                <div className="email-field">
-                  <label htmlFor="email-field-subject">
-                    <T>{"Subject"}</T> <span className="required-mark" aria-hidden="true">*</span>
-                  </label>
-                  <input
-                    id="email-field-subject"
-                    name="subject"
-                    type="text"
-                    placeholder={t('e.g. Consultation enquiry or appointment timings')}
-                    value={form.subject}
-                    onChange={(e) => updateField('subject', e.target.value)}
-                    aria-invalid={Boolean(errors.subject)}
-                    aria-describedby={errors.subject ? 'error-subject' : undefined}
-                    required
-                  />
-                  {errors.subject && (
-                    <span id="error-subject" className="field-error" role="alert">
-                      <T>{errors.subject}</T>
-                    </span>
-                  )}
                 </div>
 
                 <div className="email-field">
@@ -495,38 +396,12 @@ export default function EmailClinic() {
                     value={form.message}
                     onChange={(e) => updateField('message', e.target.value)}
                     aria-invalid={Boolean(errors.message)}
-                    aria-describedby={errors.message ? 'error-message' : 'hint-message'}
+                    aria-describedby={errors.message ? 'error-message' : undefined}
                     required
                   />
-                  <small id="hint-message" className="field-hint">
-                    <T>{"Please avoid including sensitive medical records or detailed confidential health history in general email enquiries."}</T>
-                  </small>
                   {errors.message && (
                     <span id="error-message" className="field-error" role="alert">
                       <T>{errors.message}</T>
-                    </span>
-                  )}
-                </div>
-
-                <div className="email-consent-field">
-                  <label className="email-checkbox-label" htmlFor="email-field-consent">
-                    <input
-                      id="email-field-consent"
-                      name="consent"
-                      type="checkbox"
-                      checked={form.consent}
-                      onChange={(e) => updateField('consent', e.target.checked)}
-                      aria-invalid={Boolean(errors.consent)}
-                      aria-describedby={errors.consent ? 'error-consent' : undefined}
-                    />
-                    <span>
-                      <T>{"I understand this form is for general enquiries (not medical emergencies) and I have read the"}</T>{' '}
-                      <Link to="/privacy"><T>{"Privacy Policy"}</T></Link>.
-                    </span>
-                  </label>
-                  {errors.consent && (
-                    <span id="error-consent" className="field-error" role="alert">
-                      <T>{errors.consent}</T>
                     </span>
                   )}
                 </div>
@@ -539,13 +414,13 @@ export default function EmailClinic() {
                   <a
                     className="btn outline"
                     href={
-                      form.subject.trim() || form.message.trim()
+                      form.name.trim() || form.phone.trim() || form.message.trim()
                         ? buildGmailComposeUrl(
-                            form.subject.trim() ? `[${form.topic}] ${form.subject.trim()}` : `Enquiry for ${clinic.name}`,
+                            form.name.trim() ? `Enquiry from ${form.name.trim()}` : `Enquiry for ${clinic.name}`,
                             buildFormattedBody({
                               ...form,
                               name: form.name || 'Patient',
-                              email: form.email || '',
+                              phone: form.phone || '',
                               message: form.message || '',
                             })
                           )
@@ -562,37 +437,31 @@ export default function EmailClinic() {
             )}
           </div>
 
-          <aside className="email-clinic-sidebar" data-reveal="right" aria-label="Clinic contact details">
+          <aside className="email-clinic-sidebar" aria-label="Clinic contact details">
             <div className="email-info-card">
               <h2><T>{"Direct clinic email"}</T></h2>
-              <p className="email-address-display">{clinic.email}</p>
-              <div className="email-copy-actions">
-                <button type="button" className="btn outline email-copy-btn" onClick={handleCopyClinicEmail}>
-                  <Icon name={copiedEmail ? 'check' : 'clipboard'} size={17} />
+              <div className="email-address-box">
+                <span className="email-address-text">{clinic.email}</span>
+                <button
+                  type="button"
+                  className="email-copy-inline"
+                  onClick={handleCopyClinicEmail}
+                >
+                  <Icon name={copiedEmail ? 'check' : 'clipboard'} size={15} />
                   <T>{copiedEmail ? 'Email address copied' : 'Copy email address'}</T>
                 </button>
-                <a className="btn outline email-copy-btn" href={quickGmailUrl} target="_blank" rel="noopener noreferrer">
-                  <Icon name="mail" size={17} />
-                  <T>{"Open in Gmail"}</T>
-                </a>
               </div>
-              <small className="email-sidebar-hint">
-                <T>{"If your device does not open mail links automatically, use the form on this page or open Gmail directly."}</T>
-              </small>
-            </div>
 
-            <div className="email-info-card">
-              <h2><T>{"Other ways to reach us"}</T></h2>
               <div className="email-alt-list">
                 <div className="email-alt-row">
-                  <span className="tile-icon"><Icon name="phone" size={20} /></span>
+                  <span className="tile-icon"><Icon name="phone" size={19} /></span>
                   <div>
                     <h3><T>{"Call the clinic"}</T></h3>
                     <a href={phoneHref}>{clinic.phone}</a>
                   </div>
                 </div>
                 <div className="email-alt-row">
-                  <span className="tile-icon"><Icon name="whatsapp" size={20} /></span>
+                  <span className="tile-icon"><Icon name="whatsapp" size={19} /></span>
                   <div>
                     <h3><T>{"WhatsApp"}</T></h3>
                     <a href={whatsappLink()} target="_blank" rel="noopener noreferrer">
@@ -601,18 +470,11 @@ export default function EmailClinic() {
                   </div>
                 </div>
                 <div className="email-alt-row">
-                  <span className="tile-icon"><Icon name="clock" size={20} /></span>
+                  <span className="tile-icon"><Icon name="clock" size={19} /></span>
                   <div>
                     <h3><T>{"Consultation hours"}</T></h3>
                     <p><T>{"Mon–Sat: 11 AM–2 PM & 6 PM–9 PM"}</T></p>
                     <small><T>{"Sunday: Please confirm by phone."}</T></small>
-                  </div>
-                </div>
-                <div className="email-alt-row">
-                  <span className="tile-icon"><Icon name="pin" size={20} /></span>
-                  <div>
-                    <h3><T>{"Clinic address"}</T></h3>
-                    <p><T>{clinic.address}</T></p>
                   </div>
                 </div>
               </div>

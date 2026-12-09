@@ -1,5 +1,6 @@
 .email-clinic-page {
-  padding: clamp(24px, 4vw, 48px) 0 clamp(40px, 6vw, 68px);
+  padding: clamp(24px, 4vw, 46px) 0 clamp(44px, 6vw, 70px);
+  background: linear-gradient(180deg, var(--surface) 0%, #fff 240px);
 }
 
 .email-clinic-shell {
@@ -13,7 +14,7 @@
   gap: 8px;
   font-size: 13px;
   color: var(--muted);
-  margin-bottom: 18px;
+  margin-bottom: 16px;
 }
 
 .email-clinic-crumb a {
@@ -27,28 +28,22 @@
 }
 
 .email-clinic-heading {
-  max-width: 760px;
-  margin-bottom: clamp(24px, 3.5vw, 36px);
+  max-width: 740px;
+  margin-bottom: clamp(22px, 3vw, 32px);
 }
 
 .email-clinic-heading h1 {
   font-family: var(--heading);
-  font-size: clamp(29px, 3.5vw, 44px);
+  font-size: clamp(28px, 3.4vw, 42px);
   line-height: 1.16;
-  margin: 8px 0 12px;
+  margin: 6px 0 0;
   color: var(--ink);
-}
-
-.email-clinic-heading p {
-  font-size: 15px;
-  line-height: 1.7;
-  color: var(--muted);
 }
 
 .email-clinic-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.32fr) minmax(0, 0.78fr);
-  gap: clamp(22px, 3.5vw, 38px);
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.8fr);
+  gap: clamp(22px, 3.2vw, 34px);
   align-items: start;
 }
 
@@ -56,24 +51,25 @@
 .email-info-card,
 .email-notice-card {
   background: #fff;
+  border: 1px solid var(--line);
   border-radius: 12px;
   box-shadow: var(--clinic-card-shadow);
   min-width: 0;
 }
 
 .email-form-card {
-  padding: clamp(22px, 3.2vw, 34px);
+  padding: clamp(22px, 3.2vw, 32px);
 }
 
 .email-form-header {
-  margin-bottom: 22px;
-  padding-bottom: 16px;
+  margin-bottom: 4px;
+  padding-bottom: 14px;
   border-bottom: 1px solid var(--line);
 }
 
 .email-form-header h2 {
-  font-size: clamp(22px, 2.3vw, 28px);
-  margin-bottom: 6px;
+  font-size: clamp(21px, 2.2vw, 26px);
+  margin-bottom: 5px;
   color: var(--ink);
 }
 
@@ -126,14 +122,7 @@
   font-weight: 700;
 }
 
-.optional-mark {
-  color: var(--muted);
-  font-weight: 400;
-  font-size: 13px;
-}
-
 .email-field input,
-.email-field select,
 .email-field textarea {
   width: 100%;
   min-width: 0;
@@ -147,8 +136,7 @@
   transition: border-color 0.16s ease, box-shadow 0.16s ease, background 0.16s ease;
 }
 
-.email-field input,
-.email-field select {
+.email-field input {
   min-height: 48px;
 }
 
@@ -158,7 +146,6 @@
 }
 
 .email-field input:focus,
-.email-field select:focus,
 .email-field textarea:focus {
   outline: none;
   border-color: var(--primary);
@@ -172,51 +159,11 @@
   background: #fff9f9;
 }
 
-.field-hint {
-  font-size: 12.5px;
-  line-height: 1.55;
-  color: var(--muted);
-}
-
 .field-error {
   font-size: 13px;
   font-weight: 500;
   color: var(--red-dark);
   line-height: 1.45;
-}
-
-.email-consent-field {
-  display: grid;
-  gap: 6px;
-  padding: 14px 16px;
-  background: var(--surface);
-  border-radius: 8px;
-}
-
-.email-checkbox-label {
-  display: flex;
-  align-items: flex-start;
-  gap: 11px;
-  font-size: 13.5px;
-  line-height: 1.6;
-  color: var(--ink);
-  cursor: pointer;
-}
-
-.email-checkbox-label input[type="checkbox"] {
-  width: 19px;
-  height: 19px;
-  margin-top: 2px;
-  flex-shrink: 0;
-  accent-color: var(--primary);
-  cursor: pointer;
-}
-
-.email-checkbox-label a {
-  color: var(--primary-dark);
-  font-weight: 600;
-  text-decoration: underline;
-  text-underline-offset: 3px;
 }
 
 .email-form-actions {
@@ -298,7 +245,7 @@
 
 .email-summary-list > div {
   display: grid;
-  grid-template-columns: 120px minmax(0, 1fr);
+  grid-template-columns: 110px minmax(0, 1fr);
   gap: 10px;
   font-size: 14px;
   line-height: 1.6;
@@ -366,10 +313,10 @@
   cursor: pointer;
 }
 
-/* Sidebar */
+/* Compact Sidebar */
 .email-clinic-sidebar {
   display: grid;
-  gap: 18px;
+  gap: 16px;
   min-width: 0;
 }
 
@@ -383,40 +330,50 @@
   margin-bottom: 12px;
 }
 
-.email-address-display {
-  font-size: 16px;
-  font-weight: 650;
-  color: var(--primary-dark);
+.email-address-box {
   padding: 12px 14px;
   background: var(--surface);
+  border: 1px solid var(--line);
   border-radius: 8px;
-  overflow-wrap: anywhere;
-  margin-bottom: 14px;
-}
-
-.email-copy-actions {
   display: grid;
-  gap: 9px;
+  gap: 10px;
+  margin-bottom: 18px;
 }
 
-.email-copy-btn {
+.email-address-text {
+  font-size: 15px;
+  font-weight: 650;
+  color: var(--primary-dark);
+  overflow-wrap: anywhere;
+}
+
+.email-copy-inline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
   width: 100%;
-  min-height: 44px;
-  border-radius: 8px;
-  font-size: 13.5px;
+  min-height: 38px;
+  padding: 7px 12px;
+  border: 1px solid #92c8c4;
+  border-radius: 6px;
+  background: #fff;
+  color: var(--primary-dark);
+  font-size: 13px;
+  font-weight: 600;
+  transition: background 0.16s ease, border-color 0.16s ease;
 }
 
-.email-sidebar-hint {
-  display: block;
-  margin-top: 12px;
-  font-size: 12.5px;
-  line-height: 1.55;
-  color: var(--muted);
+.email-copy-inline:hover {
+  background: var(--blue-light);
+  border-color: var(--primary);
 }
 
 .email-alt-list {
   display: grid;
   gap: 15px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
 }
 
 .email-alt-row {
@@ -427,8 +384,8 @@
 }
 
 .email-alt-row .tile-icon {
-  width: 40px;
-  height: 40px;
+  width: 38px;
+  height: 38px;
   border-radius: 8px;
 }
 
@@ -442,7 +399,7 @@
   font-weight: 650;
   letter-spacing: 0;
   color: var(--ink);
-  margin-bottom: 3px;
+  margin-bottom: 2px;
 }
 
 .email-alt-row a {
@@ -463,7 +420,7 @@
 
 .email-alt-row small {
   display: block;
-  font-size: 12.5px;
+  font-size: 12px;
   color: var(--muted);
   margin-top: 2px;
 }

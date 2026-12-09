@@ -1,4 +1,4 @@
-// Native scroll, with history restoration and optional short entrance motion.
+// Native scroll, with history restoration; page entrance motion is handled by .page-transition-view.
 export function scrollToLocation({ pathname, hash, key, navigationType, previous, positions }) {
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const samePage = previous?.pathname === pathname;
@@ -11,11 +11,6 @@ export function scrollToLocation({ pathname, hash, key, navigationType, previous
   if (saved !== undefined) window.scrollTo({ top: saved, left: 0, behavior: 'instant' });
   else if (target) target.scrollIntoView({ block: 'start', behavior: samePage && !reduced && navigationType !== 'POP' ? 'smooth' : 'instant' });
   else window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
-  if (previous && !samePage && navigationType !== 'POP' && !reduced && !hash) {
-    const main = document.getElementById('main');
-    const first = main?.querySelector('section, .page-banner');
-    if (first?.animate) return first.animate([{ opacity: 0.84 }, { opacity: 1 }], { duration: 180, easing: 'ease-out' });
-  }
   return null;
 }
 
