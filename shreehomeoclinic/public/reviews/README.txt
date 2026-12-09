@@ -1,1 +1,0 @@
-Place genuine clinic patient videos (MP4) and optional posters (WebP) here with explicit patient consent. Configure src/data/reviews.js. Do not upload private patient data or third-party testimonials without permission.

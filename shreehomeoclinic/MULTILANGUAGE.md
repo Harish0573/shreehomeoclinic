@@ -1,4 +1,0 @@
-# Language switcher
-English is the default for first-time visitors. Tap/click the globe next to the booking button to cycle English → Marathi → Hindi → English. Hold for 500 ms to open the three-language selector. Keyboard: Enter/Space cycles; Down arrow opens selection; Escape closes. Right-click also opens selection. A language choice is saved locally; no translation service or network request is required.
-
-React Context and local dictionaries in src/i18n provide translations. Original English, routes and footer design are retained. Google maps, live reviews, some dynamic text and accessibility labels may remain in their original language. Review medical/legal translations with the clinic before publishing. Narrow desktop/mobile headers reserve minimum space for the globe, and longer translated labels may reflow.

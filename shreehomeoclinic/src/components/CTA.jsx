@@ -1,3 +1,0 @@
-import {T} from '../i18n/LanguageContext';
-import React from 'react';import {Link} from 'react-router-dom';import Icon from './Icon';
-export default function CTA(){return <div className="container cta-wrap"><aside className="cta-band"><div><span className="eyebrow"><T>{"PLAN YOUR NEXT STEP"}</T></span><h2><T>{"Have questions before your visit?"}</T></h2><p><T>{"Explore the appointment process or find clinic contact information."}</T></p></div><Link className="btn gold-btn" to="/appointment"><Icon name="calendar" size={19}/> <T>{"Book Appointment"}</T> <Icon name="arrow" size={18}/></Link></aside></div>}
